@@ -2,24 +2,50 @@
   "version": 1,
   "date": "2026-12-03",
   "display_date": "Kamis, 3 Desember 2026",
-  "generated_at": "2026-12-03T01:30:12.575541+07:00",
-  "generated_at_wib": "03 Dec 2026 • 01:30 WIB",
-  "headline": "Nasib BRIS di Indeks Saham Syariah Usai BEI Atur Komposisi Baru - Harapan Rakyat",
+  "generated_at": "2026-12-03T05:47:56.563965+07:00",
+  "generated_at_wib": "03 Dec 2026 • 05:47 WIB",
+  "headline": "BERITA POPULER: Ramalan Emiten Grup Bakrie (ENRG) hingga Grup Sinar Mas Dominasi KETR - investor.id",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "BRIS • SMBC • RANS • MEDC • KOTA • GMFI menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "BRIS • SMBC • RANS • MYOH • KETR • GMFI menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "BRIS",
     "SMBC",
     "RANS",
-    "MEDC",
-    "KOTA",
+    "MYOH",
+    "KETR",
     "GMFI",
-    "CNBC",
-    "BUMN"
+    "ENRG",
+    "CNBC"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "BERITA POPULER: Ramalan Emiten Grup Bakrie (ENRG) hingga Grup Sinar Mas Dominasi KETR - investor.id",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "ENRG • KETR",
+      "summary": "Headline terbaru dari investor.id: BERITA POPULER: Ramalan Emiten Grup Bakrie (ENRG) hingga Grup Sinar Mas Dominasi KETR - investor.id",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "investor.id",
+      "time": "03 Dec 2026 • 05:03 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXUxWExJRkh6X3o1bzdQb2hBN3pRdFNPNzNXTUlsSWVFUHl5TFRuM0VWakFzV1hBenZFR1pyUFptVFpHdXp5LUdNcUhnVUQwZmt6SmRTUXdpY1k3SmZzeEtISHhkVlhINWFpcVBOYWdNamxzckYwelE3NVBpZGNlNWR5VkVFcW5Xemc0d0JlVUJaejEwWlduMzhOWVA5a2VKdXRLdWItcHgxQWxTZ1VwYmZLVVp3Ymc?oc=5"
+    },
+    {
+      "title": "Borong 98 juta MYOH, pengendali pegang hampir 60% di Samindo Resources - IDNFinancials",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "MYOH",
+      "summary": "Headline terbaru dari IDNFinancials: Borong 98 juta MYOH, pengendali pegang hampir 60% di Samindo Resources - IDNFinancials",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "IDNFinancials",
+      "time": "02 Dec 2026 • 20:40 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZXRaOUcyazJ6cmlWQjI3MmNqTFQ1aHZxZFBMaTlWNnhmeTNuYlNreTZZQjRKVGJySFNVSEhGMWhlZ2NUb2ZQRk9YU0RuQlhOT1VNRl9LekJoZ0FERllQYUdlWW9TUFdRSzVLeVR2TG11U0x5SElWM3RpU1FELTBGNkNFeno1ZWhacHNHTl82VTNsczdTVFFfUDhteDh5dlRJT25NazlHWEQxSlIzeWU3WUNn?oc=5"
+    },
     {
       "title": "Nasib BRIS di Indeks Saham Syariah Usai BEI Atur Komposisi Baru - Harapan Rakyat",
       "bgClass": "bg-usjobs",
@@ -30,21 +56,21 @@
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "Harapan Rakyat",
       "time": "02 Dec 2026 • 20:27 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUmtBWFk0ZEVJWFM3YXNfRXRxa08zQmppTk5xWTFfdFJFRGVxWTlqQVFDUVFpV0Nxcm1nSTdYczBzVzlBMjJkRWhtTFR2QTVIb043dFZwdWRWME55OW14QmY1MWMyOVowcWRGMlZkT0V5R1NiV0g4NE1MWkEyanlaRGhyX1VmandIUWlITnhpcWhudHdGM25XclpGa1lNckxUbDBuWA?oc=5"
     },
     {
-      "title": "BSI Ramai Disebut Tak Syariah, Ini Penjelasan BEI soal Saham BRIS - Koropak.co.id",
+      "title": "BSI Ramai Disebut Tak Syariah, Ini Penjelasan BEI soal Saham BRIS - Koropak.co.id - Koropak.co.id",
       "bgClass": "bg-usjobs",
       "category": "macro",
       "categoryLabel": "Makro & Market",
       "tickers": "BRIS",
-      "summary": "Headline terbaru dari Koropak.co.id: BSI Ramai Disebut Tak Syariah, Ini Penjelasan BEI soal Saham BRIS - Koropak.co.id",
+      "summary": "Headline terbaru dari Koropak.co.id: BSI Ramai Disebut Tak Syariah, Ini Penjelasan BEI soal Saham BRIS - Koropak.co.id - Koropak.co.id",
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "Koropak.co.id",
       "time": "02 Dec 2026 • 19:38 WIB",
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhCZXlsbDJpbkRYektYWENWbV8wTy1BamtKWWhFaDFYNTR4ODNCeUNfX0VqMlQxNkFMTnp3TWFaUFFGZkF6ajFPMnMydi1PN0d6SEVwQ3RTTXJSX3RtWUtpek9fUmh1bGRvZTdlSkh4MmdVajkwRHI4ako3VlprTExMa2s2eERzVS1qV2Vsa1AydU5NVWkxQWEycEdRUEZYX19DdGlSTFBIZ1RaaHZ5RWln?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhCZXlsbDJpbkRYektYWENWbV8wTy1BamtKWWhFaDFYNTR4ODNCeUNfX0VqMlQxNkFMTnp3TWFaUFFGZkF6ajFPMnMydi1PN0d6SEVwQ3RTTXJSX3RtWUtpek9fUmh1bGRvZTdlSkh4MmdVajkwRHI4ako3VlprTExMa2s2eERzVS1qV2Vsa1AydU5NVWkxQWEycEdRUEZYX19DdGlSTFBIZ1RaaHZ5RWln0gG3AUFVX3lxTE02dzBCMVlTemZfTkV0YzFkSTRFcjFlRHhGNUx4YUtLT2xwREpLNExyay11UzMxMEpFd0haNjVXNm9sY2ZaeTNKZmNxdW5tV080TkhKVEMyaGxva3U1VVF5Z0kwTEQ5aW83cVdlQzc5YmhyeUlyRU1oVTZGZkZnNFVTNWVZd25lNkVDOXBnLWdQMjUyYmV4T1BWMWxuTnVpSk9haFc1RjZUei1OcXYxck9CMzF3eHd2dw?oc=5"
     },
     {
       "title": "BSI Didepak dari 5 Indeks Saham Syariah, Benarkah BRIS Tak Lagi Sesuai Prinsip Syariah? - Nusantara 62 - Nusantara 62",
@@ -71,19 +97,6 @@
       "time": "02 Dec 2026 • 18:53 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnFhSnhaM05TbEtTWW9BMnlsT1hYM1JiaFdQZ3BMN0pGZng5UlIyalhBLW85b3V1S2FhQU5MamRLTWNMUmtrYXRLN1dNZTNzendYa25EX09HTjhZYzJnX0RuUW9zVy1iYlNYZWs1OUp1aXFGTGlLdHIxdDlSamFGRWlDTkFQZnkwdVpZM1ZvdW5XNmcyQlY0NTI0SWs2WThvazRUbVhFWTdXZk5FU2gyNnoyOV91Wm8xdjFud1c3NU3SAcYBQVVfeXFMT2N1VExXOTB3UV9YMG1JekJvRHV6VHQ2VlQ5dzBGbHFtZks3VklkM05vdFo5WDB6OWJlNGhtMnpnRmNCYWxwdUtOX3FHM3pza1RjekJIWHFLU2xhNDBuNGl5RTA5cGowd0hrTGprMVdVcHVzQlU3NDgxRjdoSVdLa0NERklVWFNUa1F6LXFUWjk4bk5LRDV5YmVMcXM5TUp6cWtPNHl1Rk5LWFVyZmtsVGIxVERZUHVMVzFncG05em9OTEtwaU9R?oc=5"
-    },
-    {
-      "title": "Prospek Menyala Saham Medco (MEDC) 2027 Usai Laba Meroket - Bisnis Indonesia Premium",
-      "bgClass": "bg-china",
-      "category": "earnings",
-      "categoryLabel": "Kinerja Emiten",
-      "tickers": "MEDC",
-      "summary": "Headline terbaru dari Bisnis Indonesia Premium: Prospek Menyala Saham Medco (MEDC) 2027 Usai Laba Meroket - Bisnis Indonesia Premium",
-      "impact": "🟡 Perhatikan perubahan laba, margin, dan respons harga setelah laporan kinerja.",
-      "source": "Bisnis Indonesia Premium",
-      "time": "02 Dec 2026 • 18:46 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDNPYS03MXhKVVB5amRkSkJRQTRKVEltS0hXcjJldUdlN3Rka3U5RTAydUszTWpJbEd6RzZ4a3hxMzQxQW96OFNmV092TEZTc3V3SGwxX3V3OHA4R3c0S19keWdxdHliMXpTS1luc2NqMzk1TmVYSHFxM2VEa1R1UjZobHdOeXJFQ3ItclJFMDduVk9paVIycHNLOE1MSG1zT3o5dU8xQklTdERu?oc=5"
     },
     {
       "title": "RANS Pimpin Kenaikan Saham Saat IHSG Melemah 0,76 Persen - Limapagi",
@@ -123,19 +136,6 @@
       "time": "02 Dec 2026 • 14:32 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUF9VWHF2MnRiWTNycVE1NWM5Q3BQTEk5RF90QlF4M1NkcndKV1BUdXZ5ZVFkSkpHTF9FVkp1QU55ZlVDRGp3TlBpSll6eThZZ0I4S2c4akc1WGFnZGdqYWliaGluaWFWdUxPUlA2dmNnR1l5TlZPeERoaWdjRmk3X1ZXbkdMS2ZrQWltVERrcm1va1RacmxQeWR4NDdVeXprR2s2OGxZMHl6Zkk3bUVpUnozRHdORlI2c05obDdJQ1VnZ2p6bUZRal93aDRoUdIBzgFBVV95cUxPUF9VWHF2MnRiWTNycVE1NWM5Q3BQTEk5RF90QlF4M1NkcndKV1BUdXZ5ZVFkSkpHTF9FVkp1QU55ZlVDRGp3TlBpSll6eThZZ0I4S2c4akc1WGFnZGdqYWliaGluaWFWdUxPUlA2dmNnR1l5TlZPeERoaWdjRmk3X1ZXbkdMS2ZrQWltVERrcm1va1RacmxQeWR4NDdVeXprR2s2OGxZMHl6Zkk3bUVpUnozRHdORlI2c05obDdJQ1VnZ2p6bUZRal93aDRoUQ?oc=5"
-    },
-    {
-      "title": "RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B - Emitennews.com",
-      "bgClass": "bg-ihsg",
-      "category": "corporate-action",
-      "categoryLabel": "Corporate Action",
-      "tickers": "KOTA",
-      "summary": "Headline terbaru dari Emitennews.com: RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B - Emitennews.com",
-      "impact": "🟡 Corporate action masuk radar. Periksa detail keterbukaan informasi dan price action.",
-      "source": "Emitennews.com",
-      "time": "02 Dec 2026 • 13:45 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOajBkU2oyVm5MLUxLa0lGM2V2SWcxWHpCRHF2dEFzb0Ytb3lKeldTS1hEMnFyc0lubHZ2SnJCU1EwQjJ3ZEdJSkZ2RXJKelBNN0FhNmpsUUkzSTFTcXB0aFpRTEs1aFFEdWxTeHV2Y0c2YUFuZUdvbDlINVFKYTZBMTBjRUVReTNtOWV1SlhEajRBakFTdGRWRkRoX1lUQU51SUE4?oc=5"
     }
   ],
   "recommendations": [
@@ -160,7 +160,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "03 Dec 2026 • 01:30 WIB • AUTO DRAFT",
+      "updated": "03 Dec 2026 • 05:47 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -185,7 +185,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "03 Dec 2026 • 01:30 WIB • AUTO DRAFT",
+      "updated": "03 Dec 2026 • 05:47 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -210,12 +210,12 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "03 Dec 2026 • 01:30 WIB • AUTO DRAFT",
+      "updated": "03 Dec 2026 • 05:47 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
     {
-      "ticker": "MEDC",
+      "ticker": "MYOH",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -228,14 +228,14 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Prospek Menyala Saham Medco (MEDC) 2027 Usai Laba Meroket - Bisnis Indonesia Premium",
+      "whyNow": "Borong 98 juta MYOH, pengendali pegang hampir 60% di Samindo Resources - IDNFinancials",
       "reasons": [
-        "📰 Prospek Menyala Saham Medco (MEDC) 2027 Usai Laba Meroket - Bisnis Indonesia Premium",
-        "🏷️ Sumber: Bisnis Indonesia Premium",
+        "📰 Borong 98 juta MYOH, pengendali pegang hampir 60% di Samindo Resources - IDNFinancials",
+        "🏷️ Sumber: IDNFinancials",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "03 Dec 2026 • 01:30 WIB • AUTO DRAFT",
+      "updated": "03 Dec 2026 • 05:47 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
