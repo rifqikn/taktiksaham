@@ -2,24 +2,76 @@
   "version": 1,
   "date": "2026-12-04",
   "display_date": "Jumat, 4 Desember 2026",
-  "generated_at": "2026-12-04T05:18:26.562176+07:00",
-  "generated_at_wib": "04 Dec 2026 • 05:18 WIB",
-  "headline": "BEI Suspensi Tiga Saham PPGL LIFE dan SAFE pada September 2026 - MediaKompeten",
+  "generated_at": "2026-12-04T09:02:32.304746+07:00",
+  "generated_at_wib": "04 Dec 2026 • 09:02 WIB",
+  "headline": "Jelang Akhir Pekan, Simak 5 Rekomendasi Saham hari Ini - CNBC Indonesia",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "CNBC • BRIS • WIKA • SAFE • PPGL • LIFE menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "CNBC • NSSS • AUTO • WIKA • SAFE • PPGL menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "CNBC",
-    "BRIS",
+    "NSSS",
+    "AUTO",
     "WIKA",
     "SAFE",
     "PPGL",
     "LIFE",
-    "BRMS",
-    "BBCA"
+    "DGIK"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "Jelang Akhir Pekan, Simak 5 Rekomendasi Saham hari Ini - CNBC Indonesia",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: Jelang Akhir Pekan, Simak 5 Rekomendasi Saham hari Ini - CNBC Indonesia",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "CNBC Indonesia",
+      "time": "04 Dec 2026 • 08:40 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGhxWWh6cDNPWjlXNmpSRjdySXB0WmJFaWQwMnpWTjJHYlp6ZHpwb095dW83QUJVbW9zN2N4OHpGZGVjSTBvaFhZaEMwelFpUUVyNG11dERlX2pGdlBDazg0Z2lhVUlac3dGYXVUbktUdEd5b2RPekg2NlpqVkJ6d1pvVXloQkNQdG5nMG9HdTB0a3hHV2VfM0t4bTZJS3RudkhrVkVuaHJzdkxjOS1wVklqWEk3d9IBuwFBVV95cUxNbkNoRkpzSFlOWWt1NU82M3lmRl9qWGRZcTd6WFdOY0hwU2RuWG1yRWpoV2l3VFRwbk9WTW91UGUxM1pqRWpoZVBodjdUS3ZralUxQU5iSHBLT3FKQlNWQlFLZGI4dXd1UlBjVTZmbkpObmtXaUNXNkJBa3lScjFNbXpFM3JDSXdxQkZ0TVQ5M1pKTlpfZEVTa0xBQUM3bjRCYWd2bFpELU5ZdmQ5WlpTWjdXNjFvSDFKa1FJ?oc=5"
+    },
+    {
+      "title": "BEI Soroti Konsentrasi Saham, AUTO hingga NSSS Masuk Daftar HSC - Rmol.id",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "AUTO • NSSS",
+      "summary": "Headline terbaru dari Rmol.id: BEI Soroti Konsentrasi Saham, AUTO hingga NSSS Masuk Daftar HSC - Rmol.id",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Rmol.id",
+      "time": "04 Dec 2026 • 07:17 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDVTaXdHV1hoa3E3LU1WeXFocnlKT0UxSFVac1BMVUlIOXJFOVRmSC0zZGxyal9YaXpIZzBpVEN5UnVBNzZYMVRmNE1UdVpXU1JQOGQ2Wk1DMzVxZk1wTFlxWXdNcDhhN1Zvd3hyekxhMkhHODRCVUJzZ0VkSm1lSWI0QTMzMGhsc3A2Smw3eDJZSk1RSlBCd2Y5V0FvR2oyR3JVZlUzTTNsOVJ0ZC1iWA?oc=5"
+    },
+    {
+      "title": "Simak! 10 Saham Paling Boncos saat IHSG Hijau di November 2026 - CNBC Indonesia",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: Simak! 10 Saham Paling Boncos saat IHSG Hijau di November 2026 - CNBC Indonesia",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "CNBC Indonesia",
+      "time": "04 Dec 2026 • 06:20 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM2dmbm4teXBoc3hoU3dNYmVWdGJQYWR2aUtmNVZKMko5aTh6Mjc1VFY4ZGhad1JSVjJkbFFyUWRybjhuaGNaZmJiWTJqLU92QUVSYlJrdnhVLVNYeHljM0JBZGI2dUV2WklRbE5sRDNkVWxldlhiMkU2UWdWanVyVnp0ZXlMWlJRTDBDQjdMYWRVaG43eEFTOXBER1l1Ty1rVTlsd3RxU25PNDNiOUdWUncybU8yNVBYeXlMd0Mxb2Q5YU1NRHfSAcYBQVVfeXFMUDNnZm5uLXlwaHN4aFN3TWJlVnRiUGFkdmlLZjVWSjJKOWk4ejI3NVRWOGRoWndSUlYyZGxRclFkcm44bmhjWmZiYlkyai1PdkFFUmJSa3Z4VS1TWHh5YzNCQWRiNnVFdlpJUWxObEQzZFVsZXZYYjJFNlFnVmp1clZ6dGV5TFpSUUwwQ0I3TGFkVWhuN3hBUzlwREdZdU8ta1U5bHd0cVNuTzQzYjlHVlJ3Mm1PMjVQWHl5THdDMW9kOWFNTUR3?oc=5"
+    },
+    {
+      "title": "BEI Tambah AUTO DGIK dan NSSS ke Daftar Saham HSC - cwibc.co.id",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "AUTO • DGIK • NSSS",
+      "summary": "Headline terbaru dari cwibc.co.id: BEI Tambah AUTO DGIK dan NSSS ke Daftar Saham HSC - cwibc.co.id",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "cwibc.co.id",
+      "time": "04 Dec 2026 • 06:01 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKVGxJWUE2NzBfNFpPSFdtRWpuSEZPeC13UzRianJNMllvQTdwR1NmeExmQ19oSHVFbW85NGZMWUNHczFteVBKUmRKd20xVnpJeS1wLUxBeG4zdnQxT3F6Ny1hWm50bTBmdkRvVmk2SzdObHdtMzV6cA?oc=5"
+    },
     {
       "title": "BEI Suspensi Tiga Saham PPGL LIFE dan SAFE pada September 2026 - MediaKompeten",
       "bgClass": "bg-usjobs",
@@ -30,7 +82,7 @@
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "MediaKompeten",
       "time": "04 Dec 2026 • 00:02 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mMlJPT1I1OVFGdm5kcFVNYkxSU0ZYeDVxdWJCVldHeGxrRFBKYWdXcjlIc1ptQzZEQW5KTFFaMEsyQWdFZ0tZNi1CVGhxcU92cGNPZTFySE52eDZwamxyRHVLUzRTM0RRaERRYnNwNHdBc2s?oc=5"
     },
     {
@@ -84,58 +136,6 @@
       "time": "03 Dec 2026 • 14:43 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlQ4dENyM3lNbk1TLWdwZEhsMU9oTEJtS1dmeVVlX3ZvWkRNM1Bpd01LZERPYUVzaHotcllzSlUteGV1MHg0d1ZPOWxOQnI2Z0RoVDZwYzFGS1M1b0pBXzNCR2JFS0VURmh3cUEwNlZDbDBXbkxpNUthT1J3dm1JNFpxb0xiMHpybUJ2ZkIwWmZHOHVlZXVQbnVwdXQxWnZodWo1Z3VLZXpISFFKb0RGdGJmSl9kLTZESXpydHd1WktVZ9IBxwFBVV95cUxPOWg3dUVlZlNnVkY0TE45cXNGZFY5NE1kWDNpSUR6Qk9wV1J1WlZ1bVhqVjlJcXdYZVczNlc2cTdTbzdLZVFxbGFBZ1hQc0pvYjlRYjBsLTAxckxzUDdaYlVSTlYyWXFjaHV0bm9TaW1ENUtESlBoOGZuOVB4YVVmem80M0U4bXpDNGlTMlBINEpGbXQyRmFRYjVCbFlJUEl5cHpxNFZXSTlhZVhFU2RtNkxJZTQzZk1Ga01Pa3k0MVNOakdxRVVN?oc=5"
-    },
-    {
-      "title": "BRIS Keluar dari Lima Indeks Syariah BEI, BSI Tetap Berstatus Emiten Syariah di Bursa hingga 2027 - Top Media - Top Media",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "BRIS",
-      "summary": "Headline terbaru dari Top Media: BRIS Keluar dari Lima Indeks Syariah BEI, BSI Tetap Berstatus Emiten Syariah di Bursa hingga 2027 - Top Media - Top Media",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Top Media",
-      "time": "03 Dec 2026 • 14:00 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkx4RG1yU0NKWVpVSm9za1VCUUxrNWdxMDNiRWozZk10TVVMbXhBTk14aUFWdHFGRXN6Rmd4cnVEUE9XVUJaMXRMRU1mcy1XOS1ZYUt6b1RidEFxbnlYZC1tdG9hYWV2RHBpdGNibnR1XzhiRHc3UzlyN0VNRDJpbE9xQjBiYURFWE0xWUdWbTlqZmhIZlpXYV9UQm53LW1Tc0tWcTF6SVZyWVF2UDNMT043TkJoVUpSTWc5MC1HSUpIek9CMXMwZ29BMnlXRFZBM0lfTnVsajhfMUnSAeABQVVfeXFMTXhuVUM2ZWMwTVB4djZYWnhWWElqVEFVTGVxUU9qX3ZUUlVFSVlTRXRLT3NSUHVDbFdnamtoOEFiWHhLWGxnQ1l6aWNNcDUxZEUyd1VYN0RkMDVPSEQxRXNoLWNSbHVrQmdlWGVObHlDbzFRQkt5TDZ2OWR0Mm5RVk1LSWJQaXdTRkVlOTJTWWd1YkY3WGZEU0stMk1wMDdYR0JCTTQ3Nld6STZQeU56d1cxWlQxcjlIRk01OGpsdWNDWHpMUC1QMkJqTW9NZkVjVW8yUWprX0ZiV1BqQ0JjZFE?oc=5"
-    },
-    {
-      "title": "Bakom Buka Suara soal Perbincangan Prabowo dan Bos MSCI - CNBC Indonesia",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Bakom Buka Suara soal Perbincangan Prabowo dan Bos MSCI - CNBC Indonesia",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "CNBC Indonesia",
-      "time": "03 Dec 2026 • 13:25 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVJrcjVxVGp4RkoweFBleUN4ajdlcExmX2lRc0hPUmdGMExQbmNMLUJKLWJoNFFnTDhLeXBmUVg3NkRfRXhzREFxV3hHYnZiT1FILTNHX1lkZldKeUVlbEpFVUxRZ1VoUXdHX092bXlWTllKUTZTNUZwTlMxMUo4M2w4a3dSMDlkTklnX1JPaGl4R2VDdi1vUzJQLUVaSGpfbG9TNWlIZjZhcnJQaEFuRDRKZnZMdWho0gG-AUFVX3lxTFB6VGVHLU5rX3NhdFFwazhOaFpzOXFHdlBaYlV6TGdZTEpPRUdmalNkemY0OG9fYXNXWjd4TzROSVNONlQxOXlDNUkyd0pscnNvWW1xQ0hqRUpGdEkzU2tfaTlKcVZocHN2RnkwOXROM2JLUUpyTldBbzZrQU5iTmVlVkFzM0VRQm9PbGlkT0VZTmVfNW9QVm5GbjlROThkR1pFdm1IemFFZG9ZOXFzb0JmM0pSSU5nd1U5aUVnTmc?oc=5"
-    },
-    {
-      "title": "Bukan Dicabut Status Syariahnya, Ini Alasan BRIS Keluar dari Lima Indeks BEI - Mahatva.id - Mahatva.id",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "BRIS",
-      "summary": "Headline terbaru dari Mahatva.id: Bukan Dicabut Status Syariahnya, Ini Alasan BRIS Keluar dari Lima Indeks BEI - Mahatva.id - Mahatva.id",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Mahatva.id",
-      "time": "03 Dec 2026 • 13:19 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTkFZdk9QYlh0QnBJRjBsSzV6RTh2U1VYZ1UyNmdtMGxMMkZxd3NSbXNLN1RVd0xfajdsNFR3cFR3cWkweG5NT2hlcUdqLVNRdFc3R1R6SkpFX2xISnJLOTZIYV9hYW5naTF6Vkt6OU5SQVhlOG9ValN3VHBQcFFPcHM3TTlqXzllVnNabUtrSzFIVUk1emtocDNfTEhnejZUUkJkTnNBWTh0a0pVWUpTVFE1NnRtcjVmU0k4LTJR0gG-AUFVX3lxTE1OQVl2T1BiWHRCcElGMGxLNXpFOHZTVVhnVTI2Z20wbEwyRnF3c1Jtc0s3VFV3TF9qN2w0VHdwVHdxaTB4bk1PaGVxR2otU1F0VzdHVHpKSkVfbEhKcks5NkhhX2FhbmdpMXpWS3o5TlJBWGU4b1VqU3dUcFBwUU9wczdNOWpfOWVWc1ptS2tLMUhVSTV6a2hwM19MSGd6NlRSQmROc0FZOHRrSlVZSlNUUTU2dG1yNWZTSTgtMlE?oc=5"
-    },
-    {
-      "title": "Saham BRMS (IDX: BRMS): Harga 1 Lot, Kinerja, dan Risiko - Pluang",
-      "bgClass": "bg-china",
-      "category": "earnings",
-      "categoryLabel": "Kinerja Emiten",
-      "tickers": "BRMS",
-      "summary": "Headline terbaru dari Pluang: Saham BRMS (IDX: BRMS): Harga 1 Lot, Kinerja, dan Risiko - Pluang",
-      "impact": "🟡 Perhatikan perubahan laba, margin, dan respons harga setelah laporan kinerja.",
-      "source": "Pluang",
-      "time": "03 Dec 2026 • 13:15 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHbTVkMXJuNjVmZHRfZGs1S2pfcVdaOTRHZTFSeGFXYk10VXVPR2UwNDVvdDBvLTlYWlJ6RnZjRF9iVndQOThlSm13YWUyTzVRcWhuZ0VIRlVIdnBRLTJqMF8ycw?oc=5"
     }
   ],
   "recommendations": [
@@ -153,19 +153,19 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Syarat Masuk dan Keluar Daftar HSC Beda, BEI Ungkap Alasannya - CNBC Indonesia",
+      "whyNow": "Jelang Akhir Pekan, Simak 5 Rekomendasi Saham hari Ini - CNBC Indonesia",
       "reasons": [
-        "📰 Syarat Masuk dan Keluar Daftar HSC Beda, BEI Ungkap Alasannya - CNBC Indonesia",
+        "📰 Jelang Akhir Pekan, Simak 5 Rekomendasi Saham hari Ini - CNBC Indonesia",
         "🏷️ Sumber: CNBC Indonesia",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "04 Dec 2026 • 05:18 WIB • AUTO DRAFT",
+      "updated": "04 Dec 2026 • 09:02 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
     {
-      "ticker": "BRIS",
+      "ticker": "NSSS",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -178,14 +178,39 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "BRIS Keluar dari Lima Indeks Syariah BEI, BSI Tetap Berstatus Emiten Syariah di Bursa hingga 2027 - Top Media - Top Media",
+      "whyNow": "BEI Soroti Konsentrasi Saham, AUTO hingga NSSS Masuk Daftar HSC - Rmol.id",
       "reasons": [
-        "📰 BRIS Keluar dari Lima Indeks Syariah BEI, BSI Tetap Berstatus Emiten Syariah di Bursa hingga 2027 - Top Media - Top Media",
-        "🏷️ Sumber: Top Media",
+        "📰 BEI Soroti Konsentrasi Saham, AUTO hingga NSSS Masuk Daftar HSC - Rmol.id",
+        "🏷️ Sumber: Rmol.id",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "04 Dec 2026 • 05:18 WIB • AUTO DRAFT",
+      "updated": "04 Dec 2026 • 09:02 WIB • AUTO DRAFT",
+      "autoDraft": true,
+      "priceFeed": false
+    },
+    {
+      "ticker": "AUTO",
+      "company": "Auto Detected",
+      "status": "wait",
+      "statusLabel": "Auto News Catalyst",
+      "planStatus": "AUTO DRAFT — News Only",
+      "timeframe": "Watchlist",
+      "entry": "Tunggu konfirmasi teknikal",
+      "entryNum": null,
+      "tp": "—",
+      "tpNum": null,
+      "cl": "Sesuaikan setelah entry",
+      "clNum": null,
+      "riskLabel": "Review manual",
+      "whyNow": "BEI Soroti Konsentrasi Saham, AUTO hingga NSSS Masuk Daftar HSC - Rmol.id",
+      "reasons": [
+        "📰 BEI Soroti Konsentrasi Saham, AUTO hingga NSSS Masuk Daftar HSC - Rmol.id",
+        "🏷️ Sumber: Rmol.id",
+        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
+        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
+      ],
+      "updated": "04 Dec 2026 • 09:02 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -210,32 +235,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "04 Dec 2026 • 05:18 WIB • AUTO DRAFT",
-      "autoDraft": true,
-      "priceFeed": false
-    },
-    {
-      "ticker": "SAFE",
-      "company": "Auto Detected",
-      "status": "wait",
-      "statusLabel": "Auto News Catalyst",
-      "planStatus": "AUTO DRAFT — News Only",
-      "timeframe": "Watchlist",
-      "entry": "Tunggu konfirmasi teknikal",
-      "entryNum": null,
-      "tp": "—",
-      "tpNum": null,
-      "cl": "Sesuaikan setelah entry",
-      "clNum": null,
-      "riskLabel": "Review manual",
-      "whyNow": "BEI Suspensi Tiga Saham PPGL LIFE dan SAFE pada September 2026 - MediaKompeten",
-      "reasons": [
-        "📰 BEI Suspensi Tiga Saham PPGL LIFE dan SAFE pada September 2026 - MediaKompeten",
-        "🏷️ Sumber: MediaKompeten",
-        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
-        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
-      ],
-      "updated": "04 Dec 2026 • 05:18 WIB • AUTO DRAFT",
+      "updated": "04 Dec 2026 • 09:02 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
