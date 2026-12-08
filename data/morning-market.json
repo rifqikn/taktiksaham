@@ -2,24 +2,37 @@
   "version": 1,
   "date": "2026-12-08",
   "display_date": "Selasa, 8 Desember 2026",
-  "generated_at": "2026-12-08T15:36:07.825774+07:00",
-  "generated_at_wib": "08 Dec 2026 • 15:36 WIB",
-  "headline": "SMCB Bakal Delisting dari BEI, Pemegang Saham Ditawari Rp 960 per Saham - Kompas.com",
+  "generated_at": "2026-12-08T18:54:10.700656+07:00",
+  "generated_at_wib": "08 Dec 2026 • 18:54 WIB",
+  "headline": "OJK: Ada 32 Aksi Korporasi Tertunda, Nilainya Tembus Rp40,75 Triliun - CNBC Indonesia",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "BSML • SMCB • CNBC • YUPI • NSSS • MBMA menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "BSML • SMCB • CNBC • YUPI • NSSS • FUJI menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "BSML",
     "SMCB",
     "CNBC",
     "YUPI",
     "NSSS",
-    "MBMA",
-    "GMFI",
-    "FUJI"
+    "FUJI",
+    "DVLA",
+    "CASA"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "OJK: Ada 32 Aksi Korporasi Tertunda, Nilainya Tembus Rp40,75 Triliun - CNBC Indonesia",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: OJK: Ada 32 Aksi Korporasi Tertunda, Nilainya Tembus Rp40,75 Triliun - CNBC Indonesia",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "CNBC Indonesia",
+      "time": "08 Dec 2026 • 15:12 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFBWSGtSUTcwRWN5Z19KaVlkTG5xbVVyX1QyZXBtTEFfekxnSzZTTWg2amdUb1M2eWlBMEY1M00wS2hwUjhLN0QwSUppd3lxM2lFY3dVcDFRMXhzaW1nNGc5UHFoTmQ2a21fc1dPZ2RfTWpNSXhhcExTV3ExbW16azF5ZDhiOWRQWHlsVWxjYWxYamQyM1pfa3I5dS0yXzZiUjd4TFNOdHlFbEU4Wk9lWXFKaUhGcFNkaDJ6TWlHWXU4UWhWMzh6OWd4b9IBywFBVV95cUxNOFBWSGtSUTcwRWN5Z19KaVlkTG5xbVVyX1QyZXBtTEFfekxnSzZTTWg2amdUb1M2eWlBMEY1M00wS2hwUjhLN0QwSUppd3lxM2lFY3dVcDFRMXhzaW1nNGc5UHFoTmQ2a21fc1dPZ2RfTWpNSXhhcExTV3ExbW16azF5ZDhiOWRQWHlsVWxjYWxYamQyM1pfa3I5dS0yXzZiUjd4TFNOdHlFbEU4Wk9lWXFKaUhGcFNkaDJ6TWlHWXU4UWhWMzh6OWd4bw?oc=5"
+    },
     {
       "title": "SMCB Bakal Delisting dari BEI, Pemegang Saham Ditawari Rp 960 per Saham - Kompas.com",
       "bgClass": "bg-usjobs",
@@ -30,8 +43,21 @@
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "Kompas.com",
       "time": "08 Dec 2026 • 15:06 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnJaRGFpVDFfMHF2RUh0SFliZ0ZlcjVLd25iWEt0R1ZfbmlGRzk0Tm12VGg1d2JjVFNabG5uam5LT1FQclRVZ2dHT0Q4b2NwaG9SQXA3R3lfNG5VM2J0SGJzV3JPNTJoeWpJS0NVUjlUdERFZVNHRHNBc0xBcF9VTlVuZGhjR0Y1VWp4SmNXRkNVa3ZfRlFhLXRMQ2I4LWJDbmhJMERPc2tmRWQwcnNwR3Zzd1R1Y1lkLWRWX0Jn?oc=5"
+    },
+    {
+      "title": "OJK Denda Pemegang Saham Utama AKRA Rp 325 Juta - SuaraGarut.ID",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "AKRA",
+      "summary": "Headline terbaru dari SuaraGarut.ID: OJK Denda Pemegang Saham Utama AKRA Rp 325 Juta - SuaraGarut.ID",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "SuaraGarut.ID",
+      "time": "08 Dec 2026 • 13:30 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5URHpjNjh4TmM4OFJJNTM3VmZGV1p0bzZTTm5ULUk3cTNHVVRjYjJqZ0JDV1pkM0ZCUHNMOWpRb0RUTlFFd1I3Z2FuOUZBMTRhOUg3eW5qbUk3cHJ0REt3VQ?oc=5"
     },
     {
       "title": "ADRO dan DVLA Tetapkan Cum Date Dividen 8 Desember 2026 - BeritaJejaring.co.id",
@@ -110,32 +136,6 @@
       "time": "08 Dec 2026 • 11:18 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2E2Sm5ZdW5GX1FiVnR2akVJM2dQM1hLVi1XMnBKOExLaFRMZUdnOGdDcEJKR3AzSlZKSkF6Nk5qM1JuQUJsWml0d0ZaM29BSDFyZU5oQlZlMUo0VUt1Si00TVZKbTZ2aDBKMEJHTDIzMVlqRzd3ODdyUlpvNnZ2T2EzV05EMG1IU2U2aDgzMG8?oc=5"
-    },
-    {
-      "title": "Dua Emiten Cum Date Dividen, MBMA hingga GMFI Bahas Aksi Korporasi - investor.id",
-      "bgClass": "bg-ihsg",
-      "category": "corporate-action",
-      "categoryLabel": "Corporate Action",
-      "tickers": "MBMA • GMFI",
-      "summary": "Headline terbaru dari investor.id: Dua Emiten Cum Date Dividen, MBMA hingga GMFI Bahas Aksi Korporasi - investor.id",
-      "impact": "🟡 Corporate action masuk radar. Periksa detail keterbukaan informasi dan price action.",
-      "source": "investor.id",
-      "time": "08 Dec 2026 • 10:35 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlNTS0d4Z3g0bjdVQVRQTVFrYk5LZ1FtRlNHeFRVdWFLTnU5c2xlUVZMWjU3b1p6MmNPQUc2WDV6T09oYlAxSEpCNHRvR2pJakhSNV96d0lmUk1rSXFBVXpNZ0Q0WUdQcTB6TFJFcFdLMUdJaWVFampSZDNObFRqQjlUMmFFNjUxbEFZZ3ZreGVvVDhCcndQTXFzWHJNZTYt?oc=5"
-    },
-    {
-      "title": "Selain BSML, BEI Juga Usut Transaksi Mencurigakan 3 Saham Ini - CNBC Indonesia",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "BSML • CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Selain BSML, BEI Juga Usut Transaksi Mencurigakan 3 Saham Ini - CNBC Indonesia",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "CNBC Indonesia",
-      "time": "08 Dec 2026 • 09:15 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGVxM1dabHJEbU5RYUNHaHdEOVRaTXlvSURhUUw1anBkVG9lYnY5bk5qV1J4RHY5VTZrZ3RycXJEbU15SnYyUDNTbm15UHI0U1AwWW5EeWZpME9Jc1VGV0p6R1N3MXVrYWd4NzJBV3hKdHlkQlRHOE8yUldkbS1fUktfbE90NmxlNWtXQjh3QVVER0UtQmUwSFQtSTUwTURoSDVIUmREZC1XVjlKZjBaWTQ1VmEtd3lVWm5Nejg3VdIBxAFBVV95cUxNSEJURzNNcXllaUVRU0NFSEhBNnpJSWZvMl9HVmdOU21JcTlCaTFEWXZoVHgtb1dvX1lQeW1KTnNkd013cjBNZWdvcUxxaENvekk0UlVndGFWZnRRWEtMbUhva1g4Ni1kZVlPV1RwZFFRUE9TbWNQdlBadFA2T2tCRFBSQUd2d1ZraE5QeVpwMXluaGpqQjFOWDdnbkE1WEp0ZlZmNWxYMW0yVmMwejA2NnRyOWRNa29KRWlHT3BiVkJJSGti?oc=5"
     }
   ],
   "recommendations": [
@@ -160,7 +160,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "08 Dec 2026 • 15:36 WIB • AUTO DRAFT",
+      "updated": "08 Dec 2026 • 18:54 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -185,7 +185,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "08 Dec 2026 • 15:36 WIB • AUTO DRAFT",
+      "updated": "08 Dec 2026 • 18:54 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -203,14 +203,14 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Mau Delisting, SMCB Bakal Buyback Semua Saham Investor di Harga Rp960 - CNBC Indonesia",
+      "whyNow": "OJK: Ada 32 Aksi Korporasi Tertunda, Nilainya Tembus Rp40,75 Triliun - CNBC Indonesia",
       "reasons": [
-        "📰 Mau Delisting, SMCB Bakal Buyback Semua Saham Investor di Harga Rp960 - CNBC Indonesia",
+        "📰 OJK: Ada 32 Aksi Korporasi Tertunda, Nilainya Tembus Rp40,75 Triliun - CNBC Indonesia",
         "🏷️ Sumber: CNBC Indonesia",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "08 Dec 2026 • 15:36 WIB • AUTO DRAFT",
+      "updated": "08 Dec 2026 • 18:54 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -235,7 +235,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "08 Dec 2026 • 15:36 WIB • AUTO DRAFT",
+      "updated": "08 Dec 2026 • 18:54 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
