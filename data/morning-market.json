@@ -2,22 +2,45 @@
   "version": 1,
   "date": "2026-12-09",
   "display_date": "Rabu, 9 Desember 2026",
-  "generated_at": "2026-12-09T14:57:29.871712+07:00",
-  "generated_at_wib": "09 Dec 2026 • 14:57 WIB",
-  "headline": "BUAT ramaikan IPO BEI 2026, saham menguat pada hari perdana - IDNFinancials",
+  "generated_at": "2026-12-09T19:53:32.720716+07:00",
+  "generated_at_wib": "09 Dec 2026 • 19:53 WIB",
+  "headline": "Lobi MSCI, Turki Janji Reformasi Pasar Modal Tuntas sebelum Juni 2027 - CNBC Indonesia",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "BUAT • SMCB • RCTI • PALM • MDKA • CNBC menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "BUAT • CNBC • SMCB menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "BUAT",
-    "SMCB",
-    "RCTI",
-    "PALM",
-    "MDKA",
-    "CNBC"
+    "CNBC",
+    "SMCB"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "Lobi MSCI, Turki Janji Reformasi Pasar Modal Tuntas sebelum Juni 2027 - CNBC Indonesia",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: Lobi MSCI, Turki Janji Reformasi Pasar Modal Tuntas sebelum Juni 2027 - CNBC Indonesia",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "CNBC Indonesia",
+      "time": "09 Dec 2026 • 17:05 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbTMtTlVfb2hJc2kzbXJVdnJ6RVRhYjRiYlJ1eVUzTUpxQW5NWlExYU5CQ1RFOTFFNlowTHVtYk1DTkpKSVJiZUc5bnY2RUlfUFpRSHlWQ080TzR3Tm9zSGNzMUE4ZE9UN0JRRWgxZDNWZWJfT3JBOVN6OTh6RkRBRG5JZXRxbDYxZWZVM3dSQzFxX2JWYjBBdi1YbUVEQzRTNDVwZjM1aXJNMW5USjJfMEFteEZ2X3lwa0l4Q2JhOUJxcVFYUGszUFZBcXUxNk3SAc8BQVVfeXFMTW0zLU5VX29oSXNpM21yVXZyekVUYWI0YmJSdXlVM01KcUFuTVpRMWFOQkNURTkxRTZaMEx1bWJNQ05KSklSYmVHOW52NkVJX1BaUUh5VkNPNE80d05vc0hjczFBOGRPVDdCUUVoMWQzVmViX09yQTlTejk4ekZEQURuSWV0cWw2MWVmVTN3UkMxcV9iVmIwQXYtWG1FREM0UzQ1cGYzNWlyTTFuVEoyXzBBbXhGdl95cGtJeENiYTlCcXFRWFBrM1BWQXF1MTZN?oc=5"
+    },
+    {
+      "title": "Daftar Emiten Disanksi OJK November 2026 Imbas Goreng Saham-Lapkeu - CNBC Indonesia",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: Daftar Emiten Disanksi OJK November 2026 Imbas Goreng Saham-Lapkeu - CNBC Indonesia",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "CNBC Indonesia",
+      "time": "09 Dec 2026 • 13:35 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQWdkdldDM1ZjZ3BHU1EzU083eXR5YURlVVRadFVKQml6UzFPZ21abzVDWFRRbUJQQnRNYm5nNGJQcnduOFpZXzVET3phZkpnX1ZCWTJpa2ZZT3EtVXI1dWRadmRCcUtVOXo1bE1Lb0pkQ0FFOHM5VWdvUnVCODV6VGlDandnVHlXS2luS2FHbU82ZTh4MmxYcDhBLUJUTVI1S2d3aFJfSVhDOFdMaWNoRENSWXRReF9WRUdoZXlTVG80eE14S3gyNGdLeEnSAcwBQVVfeXFMTUFnZHZXQzNWY2dwR1NRM1NPN3l0eWFEZVVUWnRVSkJpelMxT2dtWm81Q1hUUW1CUEJ0TWJuZzRiUHJ3bjhaWV81RE96YWZKZ19WQlkyaWtmWU9xLVVyNXVkWnZkQnFLVTl6NWxNS29KZENBRThzOVVnb1J1Qjg1elRpQ2p3Z1R5V0tpbkthR21PNmU4eDJsWHA4QS1CVE1SNUtnd2hSX0lYQzhXTGljaERDUll0UXhfVkVHaGV5U1RvNHhNeEt4MjRnS3hJ?oc=5"
+    },
     {
       "title": "BUAT ramaikan IPO BEI 2026, saham menguat pada hari perdana - IDNFinancials",
       "bgClass": "bg-usjobs",
@@ -28,7 +51,7 @@
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "IDNFinancials",
       "time": "09 Dec 2026 • 13:30 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb1RvcE02b0g0MFdzQnNfb0tucDZybHZIN2lrSFFfQmppZlV4SXg4SjZEV0EtaWM1M2FEWjlDeUJVMlJJTkZKYUUwOGhhMjI1STR1bHF1NGpIcWRLanNxYWVuRHRYNmdfUVhOQl9XWERYYVhYQzE4VHVWbE5MTmJqSGw0LUxaODJrZnEzeXJRczlfQXhjUm1SZGdNTjJ2aVNnTkZSOQ?oc=5"
     },
     {
@@ -58,27 +81,14 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVkNOS3l3V0dLbkdyTXU3SWVwX3JpaW1IOEJNWkR2MFNLaDdwZThwWGx2SHIwSlJ4UGJUVldKWUJWSzJaalZSdmhnVVF3UjZoZnBHLWNGaVJjZ3JRZVh6NGZwM2NPNGZKcGc2Y0dTVGQtcjItSVB2WlJNR09iaUpSeWxSMlFKYUZMbmpEblNDX0haek9RX1B4NFUzQmdVb2NucHppOF9ZNXZtX2hnRFE?oc=5"
     },
     {
-      "title": "Bumi Atsiri Jadi Emiten Minyak Atsiri Pertama di BEI, Sahamnya Oversubscribed 11 Kali - RCTI+",
-      "bgClass": "bg-hormuz",
-      "category": "sector",
-      "categoryLabel": "Sektor & Komoditas",
-      "tickers": "RCTI",
-      "summary": "Headline terbaru dari RCTI+: Bumi Atsiri Jadi Emiten Minyak Atsiri Pertama di BEI, Sahamnya Oversubscribed 11 Kali - RCTI+",
-      "impact": "🟡 Sentimen sektor/komoditas perlu dikonfirmasi pada emiten terkait.",
-      "source": "RCTI+",
-      "time": "09 Dec 2026 • 11:47 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWURTNHdnU3lyRzZxQVJocTBGMlJEWXNMenJ5d0RSVFJpNU5TMk5fd1RfVjJScWY3dnpYUDJMQ212a2lwc3NUUDAtWGlicnR6TkFiZ2pFXzVmS3RaZVlYbER0Yl9GcXoxNFJ3aTdGZ29USU5GUEVTZ0hRRWxvOGhfZTFBck1IVGpnSHV4TmhqSE03RmpCVExyMDlvOEh0SndsakFIN1NVRGctZzZoRW5hRzQ3RnRIZFpPd2ZtUXM3MWtjVFludVhubjdDdE8zMFA5cHV6NA?oc=5"
-    },
-    {
-      "title": "BUAT Jadi Emiten Minyak Atsiri Pertama di BEI - www.metapos.id",
+      "title": "BUAT Jadi Emiten Minyak Atsiri Pertama di BEI - https://www.metapos.id/",
       "bgClass": "bg-hormuz",
       "category": "sector",
       "categoryLabel": "Sektor & Komoditas",
       "tickers": "BUAT",
-      "summary": "Headline terbaru dari www.metapos.id: BUAT Jadi Emiten Minyak Atsiri Pertama di BEI - www.metapos.id",
+      "summary": "Headline terbaru dari https://www.metapos.id/: BUAT Jadi Emiten Minyak Atsiri Pertama di BEI - https://www.metapos.id/",
       "impact": "🟡 Sentimen sektor/komoditas perlu dikonfirmasi pada emiten terkait.",
-      "source": "www.metapos.id",
+      "source": "https://www.metapos.id/",
       "time": "09 Dec 2026 • 11:32 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoblIyNzJwWlYtenFFMk1hUU82WnNEYkg2YWpqOXZXUnA2WF9iUlNvTk5BeHJTNEY2QzNqVXVPVm9uY0hVZDVnWi1mVnRIWmNrS1hmRzljNGdpX0kyRlRRdUpHS0dwOF9XcWZtUy12NXR1U2FaZ05ydQ?oc=5"
@@ -121,19 +131,6 @@
       "time": "09 Dec 2026 • 11:13 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFF4SWNiT2V6MDA2UmxiUktvTnNmdDMzQVc5Y0lodVQ4NHhvWWZZajlCMi14VHBDMGR5VW0yM09xbmlkd2o5SlV0WE54Tnp6bUJaUEdoMzJKRi05WTlNZU1Rc2U4NWZVTWhPS2Q4SlJIVW8xejBQNDBHR0JuVXRxSnE4aWZFOHNXRzl5U0lCWEdCQTg2RlktZ3dEZ2UxUm5UWFRXa2YwVktYeGUxQ2ZsSDVxSdIBuAFBVV95cUxNVi1ldUxwVzJiSFg4QmFwRjNuRHdEa1dSbFZiWTl3MHlyTGRNb3J3dFk3NFhtak0teFhGMXl5REVpZVdWVFBUNHdHR0Z0bERQbzNPTjhYTUlSZndna3MzeVNQazJNVExvM0VTRlFkR3IzTzN1UVJRU29IV25rYjZRUE1SNGUzRlhUa29LU1FpazJQbUF1Qld5cXhFczh3cW1yNTltQjk0YjVTVTR4aUE2Y1ZjUFVUdDh2?oc=5"
-    },
-    {
-      "title": "Saham MDKA Rp3,9 Triliun Topang Likuiditas Pelunasan Utang PALM - Emitennews.com",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "MDKA • PALM",
-      "summary": "Headline terbaru dari Emitennews.com: Saham MDKA Rp3,9 Triliun Topang Likuiditas Pelunasan Utang PALM - Emitennews.com",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Emitennews.com",
-      "time": "09 Dec 2026 • 09:43 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTg4Tk5nM09hYXotOXJiS3N5OS1lSF9PR21mYkdkZGhwa0pUZmVsLXl0dHBaVHBZQVFnREpzVUdWek95REhHZHRXQjFkb21XQlY0cEtrV1M5a3Y3eTlILU80RWM5aVlrdVVTbG82Slg5bkZUZGxoMnpVdi1ZVlFUVVJqSjZpRUE1c3ZLZ0pINmtfUVo2?oc=5"
     }
   ],
   "recommendations": [
@@ -158,7 +155,32 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "09 Dec 2026 • 14:57 WIB • AUTO DRAFT",
+      "updated": "09 Dec 2026 • 19:53 WIB • AUTO DRAFT",
+      "autoDraft": true,
+      "priceFeed": false
+    },
+    {
+      "ticker": "CNBC",
+      "company": "Auto Detected",
+      "status": "wait",
+      "statusLabel": "Auto News Catalyst",
+      "planStatus": "AUTO DRAFT — News Only",
+      "timeframe": "Watchlist",
+      "entry": "Tunggu konfirmasi teknikal",
+      "entryNum": null,
+      "tp": "—",
+      "tpNum": null,
+      "cl": "Sesuaikan setelah entry",
+      "clNum": null,
+      "riskLabel": "Review manual",
+      "whyNow": "Lobi MSCI, Turki Janji Reformasi Pasar Modal Tuntas sebelum Juni 2027 - CNBC Indonesia",
+      "reasons": [
+        "📰 Lobi MSCI, Turki Janji Reformasi Pasar Modal Tuntas sebelum Juni 2027 - CNBC Indonesia",
+        "🏷️ Sumber: CNBC Indonesia",
+        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
+        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
+      ],
+      "updated": "09 Dec 2026 • 19:53 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -183,57 +205,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "09 Dec 2026 • 14:57 WIB • AUTO DRAFT",
-      "autoDraft": true,
-      "priceFeed": false
-    },
-    {
-      "ticker": "RCTI",
-      "company": "Auto Detected",
-      "status": "wait",
-      "statusLabel": "Auto News Catalyst",
-      "planStatus": "AUTO DRAFT — News Only",
-      "timeframe": "Watchlist",
-      "entry": "Tunggu konfirmasi teknikal",
-      "entryNum": null,
-      "tp": "—",
-      "tpNum": null,
-      "cl": "Sesuaikan setelah entry",
-      "clNum": null,
-      "riskLabel": "Review manual",
-      "whyNow": "Bumi Atsiri Jadi Emiten Minyak Atsiri Pertama di BEI, Sahamnya Oversubscribed 11 Kali - RCTI+",
-      "reasons": [
-        "📰 Bumi Atsiri Jadi Emiten Minyak Atsiri Pertama di BEI, Sahamnya Oversubscribed 11 Kali - RCTI+",
-        "🏷️ Sumber: RCTI+",
-        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
-        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
-      ],
-      "updated": "09 Dec 2026 • 14:57 WIB • AUTO DRAFT",
-      "autoDraft": true,
-      "priceFeed": false
-    },
-    {
-      "ticker": "PALM",
-      "company": "Auto Detected",
-      "status": "wait",
-      "statusLabel": "Auto News Catalyst",
-      "planStatus": "AUTO DRAFT — News Only",
-      "timeframe": "Watchlist",
-      "entry": "Tunggu konfirmasi teknikal",
-      "entryNum": null,
-      "tp": "—",
-      "tpNum": null,
-      "cl": "Sesuaikan setelah entry",
-      "clNum": null,
-      "riskLabel": "Review manual",
-      "whyNow": "Saham MDKA Rp3,9 Triliun Topang Likuiditas Pelunasan Utang PALM - Emitennews.com",
-      "reasons": [
-        "📰 Saham MDKA Rp3,9 Triliun Topang Likuiditas Pelunasan Utang PALM - Emitennews.com",
-        "🏷️ Sumber: Emitennews.com",
-        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
-        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
-      ],
-      "updated": "09 Dec 2026 • 14:57 WIB • AUTO DRAFT",
+      "updated": "09 Dec 2026 • 19:53 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
