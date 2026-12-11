@@ -2,20 +2,21 @@
   "version": 1,
   "date": "2026-12-11",
   "display_date": "Jumat, 11 Desember 2026",
-  "generated_at": "2026-12-11T19:19:52.484633+07:00",
-  "generated_at_wib": "11 Dec 2026 • 19:19 WIB",
+  "generated_at": "2026-12-11T23:29:19.186866+07:00",
+  "generated_at_wib": "11 Dec 2026 • 23:29 WIB",
   "headline": "Pengendali Emiten HSC, Tahir Jual 30 Juta Saham MPRO Senilai Rp331M - Emitennews.com",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "CNBC • SUPR • MPRO • KPIG • IGAR • GRIA menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "CNBC • TEBE • SUPR • MPRO • KPIG • JARR menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "CNBC",
+    "TEBE",
     "SUPR",
     "MPRO",
     "KPIG",
+    "JARR",
     "IGAR",
-    "GRIA",
-    "DOID"
+    "GRIA"
   ],
   "price_feed": false,
   "news": [
@@ -31,19 +32,6 @@
       "time": "11 Dec 2026 • 16:03 WIB",
       "featured": true,
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFg5NzN4eVppSXBKcTVpRTZuY1RFTjVJSUNtSjNwUzg0Y3BEYmRqYTVBTFNIOExFS2xxYTBUV2ZDXzZHbUpNQmxMV2xhVGlucDh3RHk5NDdRTUZlRUhZTkotVEtWVjlwYW9ZSHBnRG1OLWJyVVZLSVhLZ21SSmthQXVuZ2xLRlRPRGd3dGZnZ3Jma3ZLa014cXBVbGtJMVU?oc=5"
-    },
-    {
-      "title": "Amran jadi Wapres Saham-Saham Haji Isam Terbang, Ada yang Naik 20% - CNBC Indonesia",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Amran jadi Wapres Saham-Saham Haji Isam Terbang, Ada yang Naik 20% - CNBC Indonesia",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "CNBC Indonesia",
-      "time": "11 Dec 2026 • 15:12 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVlFINmRxVlFhV1YtcmlqTXdNNUNXRUVOVjMtMlREVndSMkptb21GVHZicHZDeXh1MVdoeFRDTjNBeXBQWU1xN2J5U24zSnVDVkxJc194RjRGZ2FxbVZGWF9ISGcyQ1VHSzJHM1NDWm11eUw1Um11WjlyVzJfb2NRcHYwaWZyRi11d0pGUi04dHBJSWV5d2hJTTlXLWdfTTV1MmpUR0h6LVBDbWt3UHRTMVQ1c05UN2N6aC0yZ0NtRTVYWHZm0gHKAUFVX3lxTE5sUnc4LUJpbmw4NnpRUWNvQ0YxX21RQ3hLWFdUVTNNUlZKeWFUajg0eXVNMG9HcjF0Y0s3SnB0NEw1WHlPdTllV0VSUUdDakZXRjExSnRQZFkycXIxWl9zMGFnUUhNTVhTZkxXd3ZpUExtZzNuWUU3M1NfYkkxeXZqb1BITy1GTVFPczlCbHlrVXB3bEdNY0FiSFd3YkpZaGQ4ZHdiZkpCUi1EbVlrc0x0Zzl5ZjgyRkVjVDkxeV9PbGpLRXlfWDd1Q3c?oc=5"
     },
     {
       "title": "325 Emiten di BEI Tak Penuhi Free Float, 7 Entitas Pilih Delisting Termasuk SUPR - Katadata.co.id",
@@ -111,19 +99,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmU2NlBVUGJBM1VpNzY0SnM4MzItcXNaU2NQSjJFeG9hQWpqWklDZnZTY0JMZ2t1dnB1bkZTanNEZllISWFIeXc2UTRsUFlEMDZiNHpUMGd4Wkt5bmpiVkpGVGt3blJBU0d1cTRXTGUxMk1HcUQzM1l5Qk5IRmIxQmxpbXlLV2t1Wm9EX2VNWkFaLXNFWURFVGUzYXZlOFRxa0RyLWVKSU9pdWVIQnJhOXFubllrRmFOZXVuddIBvAFBVV95cUxQMmU2NlBVUGJBM1VpNzY0SnM4MzItcXNaU2NQSjJFeG9hQWpqWklDZnZTY0JMZ2t1dnB1bkZTanNEZllISWFIeXc2UTRsUFlEMDZiNHpUMGd4Wkt5bmpiVkpGVGt3blJBU0d1cTRXTGUxMk1HcUQzM1l5Qk5IRmIxQmxpbXlLV2t1Wm9EX2VNWkFaLXNFWURFVGUzYXZlOFRxa0RyLWVKSU9pdWVIQnJhOXFubllrRmFOZXVudQ?oc=5"
     },
     {
-      "title": "Ada Pemilihan Wapres, Saham-saham Haji Isam Kompak Menguat - CNBC Indonesia",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Ada Pemilihan Wapres, Saham-saham Haji Isam Kompak Menguat - CNBC Indonesia",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "CNBC Indonesia",
-      "time": "11 Dec 2026 • 10:59 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMDNGaFFNWS11ZXdwcWV5N2Z0b2p6eWZyWm9sYWEzNmlWVXh5WjJJZ1VEU2pkOEg5NnJ2TnpkTXdqalhYNXNScGY1cE1xSEo0ZThZcGxHVEl6Ny1ZclhEWldtWWFxVGY5bjFQeUtBMi1jcUF3NjhVSEdHS0lXOTMtNzFkNmFlb0p0X0daMERsWkxhN2g2ZW9aWWpxbzIzMVE1NWJtdlJxS0lFT2kwVjg1N0JSblUyNWU3SmtwTTRiZkHSAcABQVVfeXFMTjAzRmhRTVktdWV3cHFleTdmdG9qenlmclpvbGFhMzZpVlV4eVoySWdVRFNqZDhIOTZydk56ZE13ampYWDVzUnBmNXBNcUhKNGU4WXBsR1RJejctWXJYRFpXbVlhcVRmOW4xUHlLQTItY3FBdzY4VUhHR0tJVzkzLTcxZDZhZW9KdF9HWjBEbFpMYTdoNmVvWllqcW8yMzFRNTVibXZScUtJRU9pMFY4NTdCUm5VMjVlN0prcE00YmZB?oc=5"
-    },
-    {
       "title": "Saham GRIA dan DOID Menguat Saat IHSG Turun 11 Desember 2026 - MediaKompeten",
       "bgClass": "bg-usjobs",
       "category": "macro",
@@ -135,6 +110,32 @@
       "time": "11 Dec 2026 • 10:15 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YekhiU19ZenhXZjBXYldfaVljRURJRjNJdC1LQ2VRT0pOekVMcldxUk9lWUQ1U0FVVGFtV1UyNGMwSjZiZV9TdU52ZkRsT0Y1SkMzcUVMb2J6X1hqdTdJUXdMdXNsNHc3TVZhSG92YlFhZkF3OFE?oc=5"
+    },
+    {
+      "title": "Saham Emiten Afiliasi Haji Isam Kompak Menguat Jelang Pemilihan Wapres, JARR dan TEBE Tertinggi - InvestorTrust",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "JARR • TEBE",
+      "summary": "Headline terbaru dari InvestorTrust: Saham Emiten Afiliasi Haji Isam Kompak Menguat Jelang Pemilihan Wapres, JARR dan TEBE Tertinggi - InvestorTrust",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "InvestorTrust",
+      "time": "11 Dec 2026 • 09:18 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTVNS3EzaGNUU0dkYjl4bWIyTTM2OUFnX2ViQUJDV2FST0xLTmRwOURUejBSSHRPRUpFdm5ZTzBuWTZzNFp0OXk4b3ZFeHl5WlNncVd6bXhJa0hLbDdyU2lmZFR1cmxfT2dtbUxMcm1RNi1KVm5sVEMwTzlqZmVxaDg5VV9SX1Bxa1dhZWlzWXYyVEhMNVJMam9sLVlFZWFISXhCYUtBcmtVY05rd1FJVVZNbDRqVTJOTU43a3Y5czNpN1k1OVNz?oc=5"
+    },
+    {
+      "title": "IHSG Menguat 0,95 Persen dan Saham BBCA Topang Indeks - MediaKompeten",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "BBCA",
+      "summary": "Headline terbaru dari MediaKompeten: IHSG Menguat 0,95 Persen dan Saham BBCA Topang Indeks - MediaKompeten",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "MediaKompeten",
+      "time": "11 Dec 2026 • 09:01 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82blFqWWlsb1phT0ROay01Z3NDUkFrb3lqU3dTN2Z6cVhtQ3AtQjNMQUpJTnpFMHhGaG1pbDB0TVVhYUNtQ016YXZfZVNwOEZUT1gzbk5oV0lrOTdfWHhGN21RcDA5d3Y1UTl3MmNqSm9rX1UtRWt5Ug?oc=5"
     }
   ],
   "recommendations": [
@@ -152,14 +153,39 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Amran jadi Wapres Saham-Saham Haji Isam Terbang, Ada yang Naik 20% - CNBC Indonesia",
+      "whyNow": "Gelombang Delisting Hantam Bursa RI, Ini Penyebabnya - CNBC Indonesia",
       "reasons": [
-        "📰 Amran jadi Wapres Saham-Saham Haji Isam Terbang, Ada yang Naik 20% - CNBC Indonesia",
+        "📰 Gelombang Delisting Hantam Bursa RI, Ini Penyebabnya - CNBC Indonesia",
         "🏷️ Sumber: CNBC Indonesia",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "11 Dec 2026 • 19:19 WIB • AUTO DRAFT",
+      "updated": "11 Dec 2026 • 23:29 WIB • AUTO DRAFT",
+      "autoDraft": true,
+      "priceFeed": false
+    },
+    {
+      "ticker": "TEBE",
+      "company": "Auto Detected",
+      "status": "wait",
+      "statusLabel": "Auto News Catalyst",
+      "planStatus": "AUTO DRAFT — News Only",
+      "timeframe": "Watchlist",
+      "entry": "Tunggu konfirmasi teknikal",
+      "entryNum": null,
+      "tp": "—",
+      "tpNum": null,
+      "cl": "Sesuaikan setelah entry",
+      "clNum": null,
+      "riskLabel": "Review manual",
+      "whyNow": "Saham Emiten Afiliasi Haji Isam Kompak Menguat Jelang Pemilihan Wapres, JARR dan TEBE Tertinggi - InvestorTrust",
+      "reasons": [
+        "📰 Saham Emiten Afiliasi Haji Isam Kompak Menguat Jelang Pemilihan Wapres, JARR dan TEBE Tertinggi - InvestorTrust",
+        "🏷️ Sumber: InvestorTrust",
+        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
+        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
+      ],
+      "updated": "11 Dec 2026 • 23:29 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -184,7 +210,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "11 Dec 2026 • 19:19 WIB • AUTO DRAFT",
+      "updated": "11 Dec 2026 • 23:29 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -209,32 +235,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "11 Dec 2026 • 19:19 WIB • AUTO DRAFT",
-      "autoDraft": true,
-      "priceFeed": false
-    },
-    {
-      "ticker": "KPIG",
-      "company": "Auto Detected",
-      "status": "wait",
-      "statusLabel": "Auto News Catalyst",
-      "planStatus": "AUTO DRAFT — News Only",
-      "timeframe": "Watchlist",
-      "entry": "Tunggu konfirmasi teknikal",
-      "entryNum": null,
-      "tp": "—",
-      "tpNum": null,
-      "cl": "Sesuaikan setelah entry",
-      "clNum": null,
-      "riskLabel": "Review manual",
-      "whyNow": "Jumlah Pemegang Saham Tujuh Emiten Grup MNC Susut 1.577, KPIG Turun Terbesar - Media Fakta",
-      "reasons": [
-        "📰 Jumlah Pemegang Saham Tujuh Emiten Grup MNC Susut 1.577, KPIG Turun Terbesar - Media Fakta",
-        "🏷️ Sumber: Media Fakta",
-        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
-        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
-      ],
-      "updated": "11 Dec 2026 • 19:19 WIB • AUTO DRAFT",
+      "updated": "11 Dec 2026 • 23:29 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
