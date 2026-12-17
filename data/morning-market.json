@@ -2,24 +2,63 @@
   "version": 1,
   "date": "2026-12-17",
   "display_date": "Kamis, 17 Desember 2026",
-  "generated_at": "2026-12-17T10:33:05.749246+07:00",
-  "generated_at_wib": "17 Dec 2026 • 10:33 WIB",
-  "headline": "IHSG Turun ke 5.076, Emiten ADMR dan TCPI Siapkan Ekspansi 2027 - gadget.qoo10.co.id",
+  "generated_at": "2026-12-17T14:22:02.135716+07:00",
+  "generated_at_wib": "17 Dec 2026 • 14:22 WIB",
+  "headline": "Saham Haji Isam JARR Sempat Naik 20,35%, Disorot BEI - Gotrade",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "TCPI • CNBC • ADMR • TEBE • RDTX • RANS menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "TCPI • MORA • ADMR • TEBE • RDTX • NCKL menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "TCPI",
-    "CNBC",
+    "MORA",
     "ADMR",
     "TEBE",
     "RDTX",
-    "RANS",
     "NCKL",
-    "MORA"
+    "MEDC",
+    "LPIN"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "Saham Haji Isam JARR Sempat Naik 20,35%, Disorot BEI - Gotrade",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "JARR",
+      "summary": "Headline terbaru dari Gotrade: Saham Haji Isam JARR Sempat Naik 20,35%, Disorot BEI - Gotrade",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Gotrade",
+      "time": "17 Dec 2026 • 12:15 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81TC1xV28xTmxvWVVvSExtYUtCMXFETy1fc2lrZl82Z2Q1S0xWQkd6cy12X01PNnpiYm5YdjhJT0RoUWFrcURiUG1sZnlZbVhhNUIzcC1LcTNLTm9RYTh1TW9xOGw2MmhqRDg3cDk4Nk8zcTJhdmpUZWFIcmVsZw?oc=5"
+    },
+    {
+      "title": "Baru Lepas Suspensi, Saham MORA Langsung ARB - Bloomberg Technoz",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "MORA",
+      "summary": "Headline terbaru dari Bloomberg Technoz: Baru Lepas Suspensi, Saham MORA Langsung ARB - Bloomberg Technoz",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Bloomberg Technoz",
+      "time": "17 Dec 2026 • 11:05 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkg0VHctWGhYanMyemhYVFJqaUxjbEl5ZlpnNVh5T29ZRUR2cVFNVGs2ZXN0M3FTOHJRT09mQmlJZFNWX0k0aXl3VnUwMTRVTUpSYnFjeUhqUWtKSElGd0paZlg0OC1kcnY2SzJIcDY5b2JtSlpHUXZVUklrdlFXVTJZTENIT05Qa0NrbVVSMDF0Qm9EdU5SSzZGZw?oc=5"
+    },
+    {
+      "title": "Emiten MEDC Raih Pinjaman Rp 1,8 Triliun dari Bank Mizuho, Buat Apa? - Liputan6.com",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "MEDC",
+      "summary": "Headline terbaru dari Liputan6.com: Emiten MEDC Raih Pinjaman Rp 1,8 Triliun dari Bank Mizuho, Buat Apa? - Liputan6.com",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Liputan6.com",
+      "time": "17 Dec 2026 • 10:00 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGQycjhVUjRBS20zaVltRE5DcmRhMThoeEhlTmdNcGp3SG9BazlPcDdseVlKWnNQeHVudWxsblJocjBEZTFaR1R2SFRJYUJ4WnJKWWtscGo3Rjl3LTJZSVV3UlRDcEFlNzBBQmJsZkxCWkU3RFFDVTM1UUNnZGFqVDRsU196VFNkemZ0aFNhRFQxeGZodVZqR2tTM2ZvZE41YzluZGNUQTFmYU9uZGZv0gGkAUFVX3lxTE52anA3VGtwc3hPY1Y1Zm9udXQwcGRvX0pJamtMNXNQeVpaZWk1ckxWczZsQmhCMUxIU0RIMlVvQmV2SFA2MmU3UGlORHBKVVNKVDB6QUZ3dG44aW1HX2c5WEF1Sml3ckdPankxazBFXy1fbUdpMjBrMDZXWDhfXzFILTNWLXpCeGhhbVhvUDlGQU9qV19KMkJWX0lNelpISkR2TVFo?oc=5"
+    },
     {
       "title": "IHSG Turun ke 5.076, Emiten ADMR dan TCPI Siapkan Ekspansi 2027 - gadget.qoo10.co.id",
       "bgClass": "bg-usjobs",
@@ -30,7 +69,7 @@
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "gadget.qoo10.co.id",
       "time": "17 Dec 2026 • 09:01 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vOTB2R2FyN0MySFlRd1h0ck9BMlRlWndzd1BVV3dnZ2NhbFF0RUExQkh1QXcyNElIMXpNQ2YyQ2lZUnd1UG8tSWhJMWFyVkwxcHNTMzJzWnY5VzJ0Szd1V1pnLTh6ZUJTZFJMV2Y1a1lDT2pSQjRQcUl6Sy0?oc=5"
     },
     {
@@ -86,56 +125,17 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHY2MVJXOEZTdGRtYlQxekt5cEhENUhGRWpTaXpFVllqWlF2b1M4VkZYWU5iX2FDSTRTYVpEa3I4UEZERFdEeWZEMTU0R2k5a0pFTExQNnlTYlF4N3UyVGpKMlEybVozUm1SbnNqaDd2TVNCdkxEangxWnkzaXROTUVzNnpCa2lCX1dHYS1zNDU4blhmdU1vbmN3?oc=5"
     },
     {
-      "title": "BEI Buka Kembali Gembok Saham MORA Mulai Hari Ini - Suara.com",
+      "title": "BEI Unsuspensi Transaksi Saham Moratelindo (MORA), Penurunan Bakal Berlanjut? - InvestorTrust",
       "bgClass": "bg-usjobs",
       "category": "macro",
       "categoryLabel": "Makro & Market",
       "tickers": "MORA",
-      "summary": "Headline terbaru dari Suara.com: BEI Buka Kembali Gembok Saham MORA Mulai Hari Ini - Suara.com",
+      "summary": "Headline terbaru dari InvestorTrust: BEI Unsuspensi Transaksi Saham Moratelindo (MORA), Penurunan Bakal Berlanjut? - InvestorTrust",
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Suara.com",
-      "time": "17 Dec 2026 • 07:52 WIB",
+      "source": "InvestorTrust",
+      "time": "17 Dec 2026 • 07:54 WIB",
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbklLZERaRUVQMlZPZnRoRy1JSkQ3aThDZUNyS3Z2WEthRU0taXY1WjZQcFk1UE0tb2ljSkZxLUhSTGtSQWhEbFQyam5ua2h6cWZLUUo3QnV4dUVLYmhfZng2bVdoSXRoMkxSeS1UNGZqUTRGa2p1dHkwMUd2ZjVSdVloRE9FMk9rWmlqUndKVlB3blZxTEJfdnJNd2fSAZwBQVVfeXFMUG5JS2REWkVFUDJWT2Z0aEctSUpEN2k4Q2VDckt2dlhLYUVNLWl2NVo2UHBZNVBNLW9pY0pGcS1IUkxrUkFoRGxUMmpubmtoenFmS1FKN0J1eHVFS2JoX2Z4Nm1XaEl0aDJMUnktVDRmalE0RmtqdXR5MDFHdmY1UnVZaERPRTJPa1ppalJ3SlZQd25WcUxCX3ZyTXdn?oc=5"
-    },
-    {
-      "title": "Saham JARR Milik Haji Isam Melonjak 20,35%, BEI Minta Klarifikasi: Manajemen Mengaku Tak Tahu Pemicu Gejolak - Aktual.com",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "JARR",
-      "summary": "Headline terbaru dari Aktual.com: Saham JARR Milik Haji Isam Melonjak 20,35%, BEI Minta Klarifikasi: Manajemen Mengaku Tak Tahu Pemicu Gejolak - Aktual.com",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Aktual.com",
-      "time": "17 Dec 2026 • 07:15 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkZfVGlHWFd3aVZPVlZITnpiUkhpb1pSZXNaZHV6X2lmTG1PdVg0LTVEUHdkZGJ5bng4VTZ6NUsyeU1qODVPTXhSeGdpTzBQZG96UTB2YlZ6LURZaEpHVGJvMjlsM3hEQlIzaTlxWTBKaFhkY1J5LTBSZWttejRsZjdjZVNTRXprVG9rQ1JOczZEQ2hnX0sxWGY2VGtreEZ5VlVJUmxHc0s0OWJ5V2JFeUVLbThXd2E1Tnd6cmhibkVCQQ?oc=5"
-    },
-    {
-      "title": "Investor Dapat Tambahan Cuan Jelang Natal, 4 Saham Ini Bagi Dividen - CNBC Indonesia",
-      "bgClass": "bg-ihsg",
-      "category": "corporate-action",
-      "categoryLabel": "Corporate Action",
-      "tickers": "CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Investor Dapat Tambahan Cuan Jelang Natal, 4 Saham Ini Bagi Dividen - CNBC Indonesia",
-      "impact": "🟡 Corporate action masuk radar. Periksa detail keterbukaan informasi dan price action.",
-      "source": "CNBC Indonesia",
-      "time": "17 Dec 2026 • 06:21 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM1NCbkFwXzRKd3N6TWRYdU4zZE5rU3RBbzFZMll5TnJUdUYyeElEZ3p5U0NEM1hJQnRKaF9ialQyRDA2ZGVtWm1OaHhYV2M2WDl3THlXZ0EzbGwwNDRHTWVPdGlldjVWbWl6LVMydFZuR1B1amZ1RF9oNmZkaDNRTWpPODNJai1rVEs4cDJjRkNETEtsWFVIenpvaEY3UDJqTG9tcVZBS2tDX1d6TTVQWUxTaXFBZzZsM0lXX3hmVG5ZZmc2MHpZ0gHMAUFVX3lxTE1jWEhUaEJrN1NWT2lhaTB6RGpiU19WUDFtTGFmWjdIMFNaU0RGZDFYWDJaUlljWjI0a19EQ1d2TDUtQlhYZTQ4VnJFS1Iwc19XVm9IVk1ORVg3NTNleHAxdG91YjYxQWxWS0xERHVtQTJhZWotakUzMjlBQ3FNU3lPT1hiQ0duWElHY1pEd0RDa1dmZ1h2bFJKb0FuR1RnLWU2blRDODZvUGlzVlA5TUtUQ01wNnozVnRTalhDeTB3NWk1YlFaU3BMc0tLUw?oc=5"
-    },
-    {
-      "title": "6.369 Investor Tinggalkan RANS, Saham Emiten Raffi Ahmad Tertekan - Journalist Independent",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "RANS",
-      "summary": "Headline terbaru dari Journalist Independent: 6.369 Investor Tinggalkan RANS, Saham Emiten Raffi Ahmad Tertekan - Journalist Independent",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Journalist Independent",
-      "time": "16 Dec 2026 • 21:56 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUnZXVUUtejAySy13QnZxd0JoRV9LcW5KOGg2UnpGT1dGVzJwaXRNcmdEeVNwaEJqTWw0SlNSYkxWTUc5Yms0SE9oR2RjZlNWY2xBZmVMOFhaNXNmSjY0bGsyNU8xdFVvM0pwOVpYZFdXR3hqRkU2QXl1d0VGODk2Y0NkalEwQlUtODk5X2w0UjRMdmFSVVVhdlR0ZGVLYkhQamxJcFk5ZGFfRHh5ZE4w?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1E1b1p2M3RabGZ2eWh3cXNybmVRMGVEX3FBRW9kZ3NXS1pTcTZZNU9EdTg5eVhDVW1vclpLaS1HLS1VZFRfMXh1UmFKNHZDTWQzclNSZmczQTlIek9OeXhDaDlPOWtFb2NSQ2t6QTljdXlIX2gydjBHT0J4eEhYT2dPNGhhSGVrUFNzWkFFaXltTGZkZEpVNFJ6Z1QzUjl1b2J5UUNsdTVsRGlzNmRNdGdn?oc=5"
     }
   ],
   "recommendations": [
@@ -160,12 +160,12 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "17 Dec 2026 • 10:33 WIB • AUTO DRAFT",
+      "updated": "17 Dec 2026 • 14:22 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
     {
-      "ticker": "CNBC",
+      "ticker": "MORA",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -178,14 +178,14 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Siap Cuan kala IHSG Merah? Simak 5 Saham Pilihan Hari Ini - CNBC Indonesia",
+      "whyNow": "Baru Lepas Suspensi, Saham MORA Langsung ARB - Bloomberg Technoz",
       "reasons": [
-        "📰 Siap Cuan kala IHSG Merah? Simak 5 Saham Pilihan Hari Ini - CNBC Indonesia",
-        "🏷️ Sumber: CNBC Indonesia",
+        "📰 Baru Lepas Suspensi, Saham MORA Langsung ARB - Bloomberg Technoz",
+        "🏷️ Sumber: Bloomberg Technoz",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "17 Dec 2026 • 10:33 WIB • AUTO DRAFT",
+      "updated": "17 Dec 2026 • 14:22 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -210,7 +210,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "17 Dec 2026 • 10:33 WIB • AUTO DRAFT",
+      "updated": "17 Dec 2026 • 14:22 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -235,7 +235,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "17 Dec 2026 • 10:33 WIB • AUTO DRAFT",
+      "updated": "17 Dec 2026 • 14:22 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
