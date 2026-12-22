@@ -2,24 +2,89 @@
   "version": 1,
   "date": "2026-12-22",
   "display_date": "Selasa, 22 Desember 2026",
-  "generated_at": "2026-12-22T11:16:15.757141+07:00",
-  "generated_at_wib": "22 Dec 2026 • 11:16 WIB",
-  "headline": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang - CNBC Indonesia",
+  "generated_at": "2026-12-22T14:36:53.410742+07:00",
+  "generated_at_wib": "22 Dec 2026 • 14:36 WIB",
+  "headline": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - Limapagi",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "CNBC • WANG • VKTR • ULTJ • SMIL • RATU menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "CNBC • ECII • INPC • ULTJ • PACK • IDEA menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "CNBC",
-    "WANG",
-    "VKTR",
+    "ECII",
+    "INPC",
     "ULTJ",
-    "SMIL",
-    "RATU",
-    "RAIN",
-    "PACK"
+    "PACK",
+    "IDEA",
+    "HITS",
+    "FORU"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - Limapagi",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "ECII • INPC",
+      "summary": "Headline terbaru dari Limapagi: Saham ECII dan INPC Melonjak Saat IHSG Melemah - Limapagi",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Limapagi",
+      "time": "22 Dec 2026 • 14:11 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ckx4Q3laNDYwQjRHNFNmOHNxX0JWX0Z5bjhXZjY0LW0tYXhMaUhLWktmV0otb3RLSE5ubmJOTzBjc3FzZ18zV1RjakxRQ2dmYXI3c3o1eEJobVJT?oc=5"
+    },
+    {
+      "title": "BEI Perketat Aturan Free Float, 6 Emiten Ini Pilih Keluar dari Bursa - CNBC Indonesia",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: BEI Perketat Aturan Free Float, 6 Emiten Ini Pilih Keluar dari Bursa - CNBC Indonesia",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "CNBC Indonesia",
+      "time": "22 Dec 2026 • 14:03 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWMxRmlUT2xOZjFLcHVRY1FSMjhCLXpsX3RKQmJpVWhFZVhOQ1BISXc4UnVfcnNXb2l3WFpmelhsR0Q1OEhlaXFiQ0VhWWNqdUhPbDhmQWRmQ0hWcTZObnItdlFIWDhQRlRHWG1FRGNyY0xJRmRncEZqc0JFSElPZzd0M1FVZnpadHVZWHhNRUg0WVptTkJjQktfUE12Wmh5OUFqRktiLXhpRTVBM3Baa0lJdFRkUzRxRjhiQWVYTXU0c0E0N2R1bdIBzgFBVV95cUxOalUtSjA5YkdPRVQ2QUxxVHBnMEVCMDRWb2hqYW93RUpEME9mVnVaTXA3VWZBbTBYT1pSeVhCVEMzZFE4cDNnNGp3Y3VrclB0ckZhTEpYN1pHVHp2Q3pOVjlNRnkxRDQxUXNHcEh6bjhocGl0NVRyOU5ySUJaZkdWcEo3R012Yi01Y3NhUG0yMkk4ZjVreGdlMHlIVXV0SUM1R1Y4aVp2VTJCWkI1UWVDUThnRUFLcVdUaWpSQjEwY0Z0ZEtNbHh2TjJjNG1YZw?oc=5"
+    },
+    {
+      "title": "Usai Akuisisi IDEA Rp 38 Miliar, Nawasena Gelar Tender Wajib Tawarkan di Rp 66 - kontan.co.id",
+      "bgClass": "bg-ihsg",
+      "category": "corporate-action",
+      "categoryLabel": "Corporate Action",
+      "tickers": "IDEA",
+      "summary": "Headline terbaru dari kontan.co.id: Usai Akuisisi IDEA Rp 38 Miliar, Nawasena Gelar Tender Wajib Tawarkan di Rp 66 - kontan.co.id",
+      "impact": "🟡 Corporate action masuk radar. Periksa detail keterbukaan informasi dan price action.",
+      "source": "kontan.co.id",
+      "time": "22 Dec 2026 • 13:48 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEp1R3AzT2hrd0xGcGpDdTRFWmdtTE5yaWlZd09NZjJJRk50QWpiMnRBMzlUUi1uVUFOV0gzNXhnVWxVSEZtTWZpS2FyQUlUdC1tVEw4TEhlWWFwWkJabDNCWjhjcmprbVk0M2hfT0ZueXN4TVNabThXbWxzVWs0SWxUVEpKZzhSS2NHWHFKWFM0QjFJTVI3OHZyV3FuN2dIUGlad09YN3B4RGdhTWg0VEQ5QdIBqwFBVV95cUxONE91R1N5TlhmYTJyZ2IyZ0xyaEk4Yi1xRTl0YzdPT3drem5MRDg3czJFR0tuNnp5Z29YU2lLX2Z0bXA2MkJNbUMzV0d1ZzVkZzE5MUM2TkpvZ0w4cXVrZU14Z2VydzhvRklzN1haOFBBSlA3UUo5Y0N0eVdUTTUwdU9jUkY5cHJTaS05NVJKUmZuakt3NFFqVGhoRGRUTzhfSEtaMTMwV09MQTg?oc=5"
+    },
+    {
+      "title": "IHSG Melemah 0,52 Persen Saat Saham ECII dan INPC Menguat - Demokratis.co.id",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "ECII • INPC",
+      "summary": "Headline terbaru dari Demokratis.co.id: IHSG Melemah 0,52 Persen Saat Saham ECII dan INPC Menguat - Demokratis.co.id",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Demokratis.co.id",
+      "time": "22 Dec 2026 • 12:14 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqZmhJQTlmYnkxd0NYQzFXa1BSRktZM01mdmJsS0FnRjFVMmdBbUlQRXI2WVVRb1p0cGJ1M2pPVlZZSXVnV0tQNzF2cnF1cWZCSk9FSDNOVWlneWdNa2UzTXlsUXBSbHA5VkdwV2lR?oc=5"
+    },
+    {
+      "title": "IHSG Turun 0,39 Persen, Saham Emiten Tomy Winata (ECII) Melonjak 35 Persen Hingga ARA - Bewara.co.id",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "ECII",
+      "summary": "Headline terbaru dari Bewara.co.id: IHSG Turun 0,39 Persen, Saham Emiten Tomy Winata (ECII) Melonjak 35 Persen Hingga ARA - Bewara.co.id",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Bewara.co.id",
+      "time": "22 Dec 2026 • 11:05 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2ktQzlMaXhLWGJTSmp3UWNwcXpKR3RHdlFaOG5VQjl5MktpZ3JaMTFyOWtOTlBYUUpKdTA5cms3QVRHSUwtREpqb3J3M1hNel9hU044UkxxZm5TUnZwVDB0TFBWeXVIRkI2d1k2ZWt0Y2kyTU1GcTEtbEI2UllYd01FN0M2dzUxR05KWDllUXlZSmFfSDVpV2c3cHpGRVBiRE1Bbw?oc=5"
+    },
     {
       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang - CNBC Indonesia",
       "bgClass": "bg-ihsg",
@@ -30,7 +95,7 @@
       "impact": "🟡 Corporate action masuk radar. Periksa detail keterbukaan informasi dan price action.",
       "source": "CNBC Indonesia",
       "time": "22 Dec 2026 • 10:05 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5"
     },
     {
@@ -71,71 +136,6 @@
       "time": "22 Dec 2026 • 08:55 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObEh0S1p3VldObUtmWEhxNF9uemkydENoMGlDTDhMSmI4UFNVRi1BMFNqaVNtLWxVWGtZSEdkMnU5andZYWJwX0RaQmF1VE13Zjd3empBY1A5eFhGcUlwTEJqSW1SR3V2NzM5UXUySzVHSkdwN0VUSFhFakVuRng4R1NyTTRycVBRVUMtaEhqQnpNR05DR09OQ2dYei1VcXpiOWZ2ZVZ5R0JHU1RjNG1pWmVXYzFMUdIBuwFBVV95cUxQZGl4UzhzZ3ROdXl4QUVzSVBlb0NMVU02QmlPX1oyMkJEX0RRaXNlai1yX3V2YVFEeG8zcUJvTXBLRlhCcmg4STE0WkxTc3BrS2pnNXZuMlBGQW1uMFpXbE1rcFZINmZTdmU4SzhwNUhMRWRZeE9MLXNaNmVzVVZpeXNzbzN1bFdPLXJLUW82dlVTMG1JWDlqWmUxUnRDaE1nZWIzb3RrRkJSQWZSSjE2SmtQRTJjOGtKUlk4?oc=5"
-    },
-    {
-      "title": "DOID Perpanjang Kontrak Tambang Rp 1,26 T, VKTR Genjot Bisnis Kendaraan Listrik - detikFinance",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "DOID • VKTR",
-      "summary": "Headline terbaru dari detikFinance: DOID Perpanjang Kontrak Tambang Rp 1,26 T, VKTR Genjot Bisnis Kendaraan Listrik - detikFinance",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "detikFinance",
-      "time": "22 Dec 2026 • 08:45 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNnRzdvSGw0bkRWMkcwWUN4SXdvWVVST0ZXM2cwMGJrdzhHNVd3YkxPTnB6STliTHdTZXQyRDJDMk9XWFRSOVYwck42QnczaEd2UUQ2UDBqRUJOWWFGalY4YjVKSWJNSS1feXQ2SV8zZGxlWkltQXlxQlh2V29DYk1qa0lsbjlwWTV2MjJRYnloWGxLSk12V2FjcWE2SjRCbmR1bEhaY0w1anpDNUlOX3Vhb3hzTzZlamY1RExscjFhOGpsOGZkMGNB0gHPAUFVX3lxTE1HanJ6V3NkRnprdjJyTklSWGJPTUZ0RXk2d2dxSDBaR3pyMG9OaFdjaHJpUk1YWUhlelV2YzI1VVBIYkFUX01acmdSdnl0aEsxUjBnSURudGlFVW1DNFN0OHAybXE1UUV6ejctb0o4Y1ppSU4yQjZ3cXVNWXd2OVZ3UUZXRGYxWUhReHhiZ28xdDJHeTJyeUQxS2pyOXNmcGU4dDlYYS1SNjZILWUtMEVxRlJxbzZxaXdrZXJENWhrU2oyRk1VeF96VDBCdllOcw?oc=5"
-    },
-    {
-      "title": "Mohamad As’ad Beli 2,21 Juta Saham OBMD, Kepemilikan Naik Jadi 11,62% - JournalArta",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "OBMD",
-      "summary": "Headline terbaru dari JournalArta: Mohamad As’ad Beli 2,21 Juta Saham OBMD, Kepemilikan Naik Jadi 11,62% - JournalArta",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "JournalArta",
-      "time": "22 Dec 2026 • 08:38 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcW9SMkw5TlJ4amVJYzNuZG53RHhLekVIQm1SX0t6enFZY21hd2dGTmxFRk01T25BaW1fRm5iNWoweVlzUk9EVy1zMnZ1QlZRNmlFdzZheDZmdWxFLXQ0dk5SRzNzUGh5UXEyMGZhZ1Q0RUxyMUhVZ191ZmZjRFk5NEZQM2VjaTNsUTlkQjBNdlFraTdRcnN6UXNLTnhFQ0xORHMycEZMQ1M?oc=5"
-    },
-    {
-      "title": "Investor Bisa Panen Cuan Dividen Akhir Tahun, Ini Daftar 8 Sahamnya - CNBC Indonesia",
-      "bgClass": "bg-ihsg",
-      "category": "corporate-action",
-      "categoryLabel": "Corporate Action",
-      "tickers": "CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Investor Bisa Panen Cuan Dividen Akhir Tahun, Ini Daftar 8 Sahamnya - CNBC Indonesia",
-      "impact": "🟡 Corporate action masuk radar. Periksa detail keterbukaan informasi dan price action.",
-      "source": "CNBC Indonesia",
-      "time": "22 Dec 2026 • 08:05 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEFvVlNKbmxZVUpLU3V4WHM1bFBJZUgwS0QwbUM4OXRrQWdCd1dyWkZ0Ml9HOGNMemR2U1RiMXJoXzRvN1V2RW14UGV2b3FGbFVORUtVc1RBd3ZGYXgyTktseUZqUnFGOUl3OUlPTl9SOHZseDFXTXVTTU5OVFZmTTFjMTByM3I1Q3kyVGtsOXRWc3d2bjNYczRWWmg0U29oZW5jZVNwZVBGUDVJRjNtQTcyRjh1YXFfM2ZyTmt0b0FHS2NiRFFB0gHMAUFVX3lxTE1wSnowUlVPejJrN0hPSUpZcGRRYlRBTkJGa1ByUmZKSl9XamlPZ09iQnJoUTlkTElVY3ZYT2lzd3k3ZXV2YjBzQ3NDa0JLVmRNQ29PSXIwYW5raHdUWUZhMW1PRlI0S3MxNVkxeHlDS21MSFpHOFctamNPOFBxVXJkRVUxclZpVXhmVk9aRC1oblRjcFI1SU9PcTdtbVVJcTFYNmoydkl4NHphRkhTWW5lSmtJSzM5UDRmR1JmZDZRcGhZSTRJTDU0Z3JPUw?oc=5"
-    },
-    {
-      "title": "IHSG Berpeluang Rebound Terbatas, BRI Danareksa Sekuritas: Beli RATU Cs, Jual SMIL - StockWatch.id",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "RATU • SMIL",
-      "summary": "Headline terbaru dari StockWatch.id: IHSG Berpeluang Rebound Terbatas, BRI Danareksa Sekuritas: Beli RATU Cs, Jual SMIL - StockWatch.id",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "StockWatch.id",
-      "time": "22 Dec 2026 • 07:57 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1YyZEtSdllnSjlWaWk2dXJoVXI0V0QyWWZOQ2ZSYWhkb1VJWVJ1Z1pXaS1IRkl4OTAxSUZRb3ZHcnV4SU1TZExWR2VhVWdOQnM0M3BuMDlaOTY0eU5HWVA4cFVaN0QwUXppZDZGb3c0bmZGNGtORnQwSG1xeUg1ZkNHajRLWExHb0VUSERHNjE5c3JNbF9oNjZBUmhjMUhXeXB0Wg?oc=5"
-    },
-    {
-      "title": "2 Saham RAIN & WANG IPO Di Awal 2027, Simak Prospek, Valuasi dan Risiko Investasinya - kontan.co.id",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "RAIN • WANG",
-      "summary": "Headline terbaru dari kontan.co.id: 2 Saham RAIN & WANG IPO Di Awal 2027, Simak Prospek, Valuasi dan Risiko Investasinya - kontan.co.id",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "kontan.co.id",
-      "time": "22 Dec 2026 • 05:40 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc05ic21jUjdLZ3VXb21TbzNHM2FodmFEOGp5bWNBalE3VktGcnN0Q2RFa0IwNF85U3l5bUM5a1hLNHRNMV9HdjhVQ3NJRmd0X3RQUHJIRXhQX3hTZjRrUW9iLUJsZ2x3Y3U3MFNabmd0WS1uaUFCVGFXY1VENXYzTFlrZkx4S3QyYVRVUmpGaE9TUkNpSlhRM3JkRjF4ZXk3Y0UwSWRua1kybUExUlY4MVk3bm9pOU3SAa8BQVVfeXFMTW16MUlDeWJkbU9WRXZZVno0RDZub18xWl9wZElGOHN3b2xIWjJsckwtTXppRDR2SVExX1c5OWxfNUgzcmFhQzVweEIxUm9fcTQ4QjBWa3prQnI1ekhtUF9ldzVZd2NuRWxNWXZ5V2xIYnJnUnVrZDFiYm9samt0aHYtR05rZERpcUNMOEJfZmNDRUszbDFDZ1V0X3RPTkJQQzdfUUxtQlBMQUVCV2FSTQ?oc=5"
     }
   ],
   "recommendations": [
@@ -153,19 +153,19 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang - CNBC Indonesia",
+      "whyNow": "BEI Perketat Aturan Free Float, 6 Emiten Ini Pilih Keluar dari Bursa - CNBC Indonesia",
       "reasons": [
-        "📰 Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang - CNBC Indonesia",
+        "📰 BEI Perketat Aturan Free Float, 6 Emiten Ini Pilih Keluar dari Bursa - CNBC Indonesia",
         "🏷️ Sumber: CNBC Indonesia",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "22 Dec 2026 • 11:16 WIB • AUTO DRAFT",
+      "updated": "22 Dec 2026 • 14:36 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
     {
-      "ticker": "WANG",
+      "ticker": "ECII",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -178,19 +178,19 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "2 Saham RAIN & WANG IPO Di Awal 2027, Simak Prospek, Valuasi dan Risiko Investasinya - kontan.co.id",
+      "whyNow": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - Limapagi",
       "reasons": [
-        "📰 2 Saham RAIN & WANG IPO Di Awal 2027, Simak Prospek, Valuasi dan Risiko Investasinya - kontan.co.id",
-        "🏷️ Sumber: kontan.co.id",
+        "📰 Saham ECII dan INPC Melonjak Saat IHSG Melemah - Limapagi",
+        "🏷️ Sumber: Limapagi",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "22 Dec 2026 • 11:16 WIB • AUTO DRAFT",
+      "updated": "22 Dec 2026 • 14:36 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
     {
-      "ticker": "VKTR",
+      "ticker": "INPC",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -203,14 +203,14 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "DOID Perpanjang Kontrak Tambang Rp 1,26 T, VKTR Genjot Bisnis Kendaraan Listrik - detikFinance",
+      "whyNow": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - Limapagi",
       "reasons": [
-        "📰 DOID Perpanjang Kontrak Tambang Rp 1,26 T, VKTR Genjot Bisnis Kendaraan Listrik - detikFinance",
-        "🏷️ Sumber: detikFinance",
+        "📰 Saham ECII dan INPC Melonjak Saat IHSG Melemah - Limapagi",
+        "🏷️ Sumber: Limapagi",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "22 Dec 2026 • 11:16 WIB • AUTO DRAFT",
+      "updated": "22 Dec 2026 • 14:36 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -235,7 +235,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "22 Dec 2026 • 11:16 WIB • AUTO DRAFT",
+      "updated": "22 Dec 2026 • 14:36 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
