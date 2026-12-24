@@ -2,24 +2,50 @@
   "version": 1,
   "date": "2026-12-24",
   "display_date": "Kamis, 24 Desember 2026",
-  "generated_at": "2026-12-24T10:42:57.079064+07:00",
-  "generated_at_wib": "24 Dec 2026 • 10:42 WIB",
-  "headline": "Saham Hapsoro (RATU) dan Prajogo (PTRO) Masuk Daftar Saham Paling Moncer - Bisnis.com - Market",
+  "generated_at": "2026-12-24T14:29:30.973842+07:00",
+  "generated_at_wib": "24 Dec 2026 • 14:29 WIB",
+  "headline": "Sahamnya ARB Beruntun, Emiten Gabriel Rey (MMIX) Klarifikasi Kabar Ini - Emitennews.com",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "TRUK • ECII • WSKT • VICI • SINI • RATU menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "TRUK • ECII • VICI • SINI • RATU • PTRO menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
     "TRUK",
     "ECII",
-    "WSKT",
     "VICI",
     "SINI",
     "RATU",
     "PTRO",
+    "PANI",
     "NSSS"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "Sahamnya ARB Beruntun, Emiten Gabriel Rey (MMIX) Klarifikasi Kabar Ini - Emitennews.com",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "MMIX",
+      "summary": "Headline terbaru dari Emitennews.com: Sahamnya ARB Beruntun, Emiten Gabriel Rey (MMIX) Klarifikasi Kabar Ini - Emitennews.com",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Emitennews.com",
+      "time": "24 Dec 2026 • 14:20 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXBTT3g1U3RqZExGelVvZGpMU0JsdWNscGxFbHF2ZHFXRmtHWmExTGlXbmRQTjFHTXZDUUtPZVMtb0c2cVUyRHhVMWZWVExzaEJMdUVTQWdDbW9qMWFuT0hLOXBXUFJDU3RNUFVDU0tlZmdOYl9fN3A2dTR1RmtTZEhzcXFPM0czblFQRzdnTU5GZzRSOFJ3cUtHcUZTb09Y?oc=5"
+    },
+    {
+      "title": "10 Saham Paling Boncos Sepekan di BEI, FILM Anjlok 17,07 Persen - Pena Insight",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "FILM",
+      "summary": "Headline terbaru dari Pena Insight: 10 Saham Paling Boncos Sepekan di BEI, FILM Anjlok 17,07 Persen - Pena Insight",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Pena Insight",
+      "time": "24 Dec 2026 • 14:10 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTZqNEhjd2ZsR0xIOVJoeENZS3hPaGJiQ3RLbnVtZU1HQzJGN0pycWlkOHdlclI5TndaRnRpWHI3eENyRkZvMlQ1di1kYWVkYnJ3djY3d2tuSF92REdRaVhVbHlIMnpnUG0ySzY5ZXdGWHNWN2Z2NkphZzh1VDhRV09TSWlxYnAzOFo2clJVbm01NWRL?oc=5"
+    },
     {
       "title": "Saham Hapsoro (RATU) dan Prajogo (PTRO) Masuk Daftar Saham Paling Moncer - Bisnis.com - Market",
       "bgClass": "bg-usjobs",
@@ -30,7 +56,7 @@
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "Bisnis.com - Market",
       "time": "24 Dec 2026 • 10:26 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlZ2dHRWV1E5TVpoNEhBOEs4QUk2MF9BbzVJakZpVHhPUFY1emVqZlUyRGsyOUxZck9ucU9pMmM2aEV4OENUVGhUclhFX1piS3VOSlhFVlQwZm15Tm1CYl9VNmpzV2l1cDZSTDJfTTdfNGVUaV9xSkN2b0VkOE5Zd0xpNXJ0SWNJTS1VY0lnSjNlTlRnMkg2QWJ2aEFRdTgtY0NKcW5yaFlXMFlRUWstN3dmc0FiRDNQMkE?oc=5"
     },
     {
@@ -86,6 +112,19 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjVuOUU3b3JFdnhkdlJpblhzX0tNdGk1MUtONlpQM3RaNG9WVllXYXZ1YmRFVDNLRXFYRjFzRHNkQmNINXBlOEh6VFY1ZnRMUXc3cUI2aExQeHhUYWU2WVVPTjNxcksyQ1lmYVBWaFhIdlRHNG42TG1TNmF4ZVhzS1d4TkxieVlrd2tUUHFEZkZ5aEFrTWZV?oc=5"
     },
     {
+      "title": "Saham PANI Hari Ini Turun 2%, Laba Q3 Justru Melonjak 145% - Bursa Nusantara",
+      "bgClass": "bg-china",
+      "category": "earnings",
+      "categoryLabel": "Kinerja Emiten",
+      "tickers": "PANI",
+      "summary": "Headline terbaru dari Bursa Nusantara: Saham PANI Hari Ini Turun 2%, Laba Q3 Justru Melonjak 145% - Bursa Nusantara",
+      "impact": "🟡 Perhatikan perubahan laba, margin, dan respons harga setelah laporan kinerja.",
+      "source": "Bursa Nusantara",
+      "time": "24 Dec 2026 • 06:00 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0FZejIyTUM1UXBhTzJudTZ0NGtjQXR6TmltLU1NZ3pfUmNRNW1rZ1VzbGVLTl9DQ0RQTDZCU2wxUGh6VHJ5ZzVLTkRWR1dpb1htcGF2NVo1SEx4cGw3UGtUNWhiQlFEd2ZMblNIXzhQcTN5d2M5STZ1S3Z1Z1hpTlRSMU1qN1k1dDhJ0gGQAUFVX3lxTE5vZU1DaTEwY2dSak90d0NGUjBHRExndnJlcURuc0FXV0hLSm1Da1lxRHlOU1l4aUg0WXRRRmpYcTJydFRqbkxuZVBHMVlJUFpWTUwxZDdHNGVsOEdaYTFpQkpTcGZLSUJJYlZ5SF9zRGJ3NGNtQjJHRDZaOE9vWE9pNFNKZVR6Zmp5YXNNRUVuSw?oc=5"
+    },
+    {
       "title": "Jaringan Pengendali NSSS, CASA & FUJI di Balik Manipulasi Saham - Bloomberg Technoz",
       "bgClass": "bg-usjobs",
       "category": "macro",
@@ -97,45 +136,6 @@
       "time": "23 Dec 2026 • 21:00 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGRqOGUzQ1l3d2lmMGpzbU5obkFxQVFpV1JwM2RBc2JnUDNQaEYtOUFLeS1JQ2lQQ3MwZnZRNmhhVWtxSW91SUUxTFo5YU93R21ETXJXcE10dnlPbk1PRGZDaVVkQVM3TGNPeEpHdVZsUnp2bXUzMFJ5bXJ6U1FPTVRPUmU4XzhWNm5VdFJkVEp2UklRZVhHa2dFck0tTkp6bXF5VEZOWURBaVpMODZkUk1n?oc=5"
-    },
-    {
-      "title": "Investor Asing Borong MAPI dan Enam Saham Ini pada 2026 - Demokratis.co.id",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "MAPI",
-      "summary": "Headline terbaru dari Demokratis.co.id: Investor Asing Borong MAPI dan Enam Saham Ini pada 2026 - Demokratis.co.id",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Demokratis.co.id",
-      "time": "23 Dec 2026 • 19:33 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40bE81YmJOeHR3SmpKSUstUkNsSFRhWGFPMXUxWS00LW4wUW9icUxIbXJzTDNaTFhYTjRXQ2ZmaFdEX21FN2VuYjM0U2VkMmp0cmdTZ1c1Y3RyY1pNa05naFZyMmY0TmVH?oc=5"
-    },
-    {
-      "title": "BEI Buka Suspensi Saham Waskita Karya (WSKT) Setelah Disuspensi Lebih dari Tiga Tahun - Berita Moneter",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "WSKT",
-      "summary": "Headline terbaru dari Berita Moneter: BEI Buka Suspensi Saham Waskita Karya (WSKT) Setelah Disuspensi Lebih dari Tiga Tahun - Berita Moneter",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Berita Moneter",
-      "time": "23 Dec 2026 • 18:40 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYXBNT1ZEYklsOV93Vl96V2Y1V3pJN0RHdHlmUS0xclBFeEw4b1Z6OWhUeHB4NmxzUUxxNGpBTHVsOXpTRlBMZFZmb0ROMlhwSFdlSVNWLVFiWDVKczlSZ3A1dkx2TTFDQUdidWdjZHRTZTE4R0hmTllIenE2SE56VTczeXhTYjBNOHc2VmprREJLejBLeWM5VHdtbmtWNXBBMlFaczJRZnF2UDhwa0VJ?oc=5"
-    },
-    {
-      "title": "Kepemilikan Langsung, Sentra Investa Maksima Beli 162.000 Saham BMBL - Emitennews.com",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "BMBL",
-      "summary": "Headline terbaru dari Emitennews.com: Kepemilikan Langsung, Sentra Investa Maksima Beli 162.000 Saham BMBL - Emitennews.com",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Emitennews.com",
-      "time": "23 Dec 2026 • 18:30 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT05hTERYQk5oRVpjR1dIZ2ZPbnhITnZmVmIyaUgwYWJGNzlZREFNWUVETWhoaEdMWnZTWnBGa3NpWnVVNzZ6NE1ZZmJYUHZUWjlWN2xCQ1c2eXFoemtBRHNaUFY4aTZ6cjZTTWVTWUhWWmhjOVc4YVZVc1ljTHB2NmMzZE5ENmx6eEFXTWtyTzd1Y1N1QzRac252SFZ3RTQ?oc=5"
     }
   ],
   "recommendations": [
@@ -160,7 +160,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "24 Dec 2026 • 10:42 WIB • AUTO DRAFT",
+      "updated": "24 Dec 2026 • 14:29 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -185,32 +185,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "24 Dec 2026 • 10:42 WIB • AUTO DRAFT",
-      "autoDraft": true,
-      "priceFeed": false
-    },
-    {
-      "ticker": "WSKT",
-      "company": "Auto Detected",
-      "status": "wait",
-      "statusLabel": "Auto News Catalyst",
-      "planStatus": "AUTO DRAFT — News Only",
-      "timeframe": "Watchlist",
-      "entry": "Tunggu konfirmasi teknikal",
-      "entryNum": null,
-      "tp": "—",
-      "tpNum": null,
-      "cl": "Sesuaikan setelah entry",
-      "clNum": null,
-      "riskLabel": "Review manual",
-      "whyNow": "BEI Buka Suspensi Saham Waskita Karya (WSKT) Setelah Disuspensi Lebih dari Tiga Tahun - Berita Moneter",
-      "reasons": [
-        "📰 BEI Buka Suspensi Saham Waskita Karya (WSKT) Setelah Disuspensi Lebih dari Tiga Tahun - Berita Moneter",
-        "🏷️ Sumber: Berita Moneter",
-        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
-        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
-      ],
-      "updated": "24 Dec 2026 • 10:42 WIB • AUTO DRAFT",
+      "updated": "24 Dec 2026 • 14:29 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -235,7 +210,32 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "24 Dec 2026 • 10:42 WIB • AUTO DRAFT",
+      "updated": "24 Dec 2026 • 14:29 WIB • AUTO DRAFT",
+      "autoDraft": true,
+      "priceFeed": false
+    },
+    {
+      "ticker": "SINI",
+      "company": "Auto Detected",
+      "status": "wait",
+      "statusLabel": "Auto News Catalyst",
+      "planStatus": "AUTO DRAFT — News Only",
+      "timeframe": "Watchlist",
+      "entry": "Tunggu konfirmasi teknikal",
+      "entryNum": null,
+      "tp": "—",
+      "tpNum": null,
+      "cl": "Sesuaikan setelah entry",
+      "clNum": null,
+      "riskLabel": "Review manual",
+      "whyNow": "TRUK, VICI, hingga SINI Hiasi Top Gainers Sepekan Jelang Natal - Emitennews.com",
+      "reasons": [
+        "📰 TRUK, VICI, hingga SINI Hiasi Top Gainers Sepekan Jelang Natal - Emitennews.com",
+        "🏷️ Sumber: Emitennews.com",
+        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
+        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
+      ],
+      "updated": "24 Dec 2026 • 14:29 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
