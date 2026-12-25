@@ -2,21 +2,21 @@
   "version": 1,
   "date": "2026-12-25",
   "display_date": "Jumat, 25 Desember 2026",
-  "generated_at": "2026-12-25T10:23:05.494604+07:00",
-  "generated_at_wib": "25 Dec 2026 • 10:23 WIB",
+  "generated_at": "2026-12-25T14:43:50.599737+07:00",
+  "generated_at_wib": "25 Dec 2026 • 14:43 WIB",
   "headline": "10 Saham Paling Menggila Sepanjang 2026, TRUK Terbang 1.049% - InvestorTrust",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "CNBC • WSKT • TRUK • KSEI • INCO • BUMI menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "WSKT • TRUK • SRIA • KSEI • INCO • CNBC menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
-    "CNBC",
     "WSKT",
     "TRUK",
+    "SRIA",
     "KSEI",
     "INCO",
+    "CNBC",
     "BUMI",
-    "BMRI",
-    "BBCA"
+    "BMRI"
   ],
   "price_feed": false,
   "news": [
@@ -99,6 +99,19 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oTU42b1dESmJvVFY2YWprWnktaEd0MXEtcEhoM2UtOC1YSHBSQkh6czJPQ2xSQjNQUG1FZEtIYWp1N0RlY0VQOTh0ZUJpNkpxbDFGLTROa3ZWU0V5R0R6RGFPNXlxRndn?oc=5"
     },
     {
+      "title": "Bank Muamalat Salurkan Pembiayaan SRIA Wakaf ke SGM, Ini Targetnya - Emitennews.com",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "SRIA",
+      "summary": "Headline terbaru dari Emitennews.com: Bank Muamalat Salurkan Pembiayaan SRIA Wakaf ke SGM, Ini Targetnya - Emitennews.com",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Emitennews.com",
+      "time": "24 Dec 2026 • 20:00 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVUxWUxpSjJiVGw0T2FOUk5IeEk1Ylc2aHQ4UFpFOGFYSjhPUUd1MndxV1VRUHRlSFdNLUx3eldJLUlyejByREZFUFl6RlVpM0tCdXU3Uy1zVHFDNE9xRWdLZ1NLZTRBVWo1dkV2bzdYTmVHeW1oZ05pMEhac3NXaFlWWkZLaGJ0T1YzN1NnSVZoQ0FPTE5heA?oc=5"
+    },
+    {
       "title": "Dividen Saham Bank Mandiri (BMRI) 2026: Jadwal Cum Date, Besaran & Dividend Yield - Ajaib",
       "bgClass": "bg-ihsg",
       "category": "corporate-action",
@@ -123,47 +136,9 @@
       "time": "24 Dec 2026 • 17:20 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzlNTWNwSm1ZMGp4aDFGRXllWk5KSnpRbzlpbjZxZ25DV1pvN251MVBneDZwWmFiRnQxT1duN2s4R09kN1hnWGhIbFQ0ZkViVmV2YTE4YUQ0OVA0aUlybUtYaVgtQWtRVTJjZGpuampOTnBRdk1GWm5seG84ZjJUeDkwSXJjR1E0TGxnNmotRndiZjUwR0xQQlZUVHNxbFltSlJIZ1JpS3I2UjdoQ1A4Z2pDeFpKZEU?oc=5"
-    },
-    {
-      "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026! - CNBC Indonesia",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026! - CNBC Indonesia",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "CNBC Indonesia",
-      "time": "24 Dec 2026 • 16:00 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUkhfTDhIclhWWFo2ZVl4aXpyX1dKbGtkNUk4dzJEVXNsWlQ3NTZ1UXN2UDFndlBfeFpPclk5U3QzSXRlRTFLSEtzU0tkRWdQNFpWdWMzendvNWJRcnZTU2Vac3k1QXh4NG1nM0s5UXpWWkd2RDV0Uk9YM19FZU1iUmRWYlg0Wjc2dDI1ZF9qVlFYZk9ZbW14aVEyS0JaNkdiRVlreWN3WG9DZncwdWxiNUR2LW51enA5OHVENEJHRmJnelVLaVFSQ1hB0gHPAUFVX3lxTE44eDBwMkt3UVltNm5jc1FteS15Rl9WUmZlamNlU3laU3hfZGJQN1VMVnVNWWRtaVhHZ2tLb2JKOEhyV0VEY051S0xIc201RVVTa1lhaHFPVGdUb3VHZzdCWTdBWGtnOTJhaTRyVGpBSGJjb0x2MTlhV0VvRGRoVGNWaUQxVlI5aUpCNUQxVjhTSFk1d2l1TkRhMC1fOGRvRXBlczFHX3Z0dTUzMEdqYkZEandHNE1yM3BwUmhia0xFNHFXc05yR2F4UnZWUFRNdw?oc=5"
     }
   ],
   "recommendations": [
-    {
-      "ticker": "CNBC",
-      "company": "Auto Detected",
-      "status": "wait",
-      "statusLabel": "Auto News Catalyst",
-      "planStatus": "AUTO DRAFT — News Only",
-      "timeframe": "Watchlist",
-      "entry": "Tunggu konfirmasi teknikal",
-      "entryNum": null,
-      "tp": "—",
-      "tpNum": null,
-      "cl": "Sesuaikan setelah entry",
-      "clNum": null,
-      "riskLabel": "Review manual",
-      "whyNow": "Krisis Kepercayaan dan Masa Depan Pasar Modal Indonesia - CNBC Indonesia",
-      "reasons": [
-        "📰 Krisis Kepercayaan dan Masa Depan Pasar Modal Indonesia - CNBC Indonesia",
-        "🏷️ Sumber: CNBC Indonesia",
-        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
-        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
-      ],
-      "updated": "25 Dec 2026 • 10:23 WIB • AUTO DRAFT",
-      "autoDraft": true,
-      "priceFeed": false
-    },
     {
       "ticker": "WSKT",
       "company": "Auto Detected",
@@ -185,7 +160,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "25 Dec 2026 • 10:23 WIB • AUTO DRAFT",
+      "updated": "25 Dec 2026 • 14:43 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -210,7 +185,32 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "25 Dec 2026 • 10:23 WIB • AUTO DRAFT",
+      "updated": "25 Dec 2026 • 14:43 WIB • AUTO DRAFT",
+      "autoDraft": true,
+      "priceFeed": false
+    },
+    {
+      "ticker": "SRIA",
+      "company": "Auto Detected",
+      "status": "wait",
+      "statusLabel": "Auto News Catalyst",
+      "planStatus": "AUTO DRAFT — News Only",
+      "timeframe": "Watchlist",
+      "entry": "Tunggu konfirmasi teknikal",
+      "entryNum": null,
+      "tp": "—",
+      "tpNum": null,
+      "cl": "Sesuaikan setelah entry",
+      "clNum": null,
+      "riskLabel": "Review manual",
+      "whyNow": "Bank Muamalat Salurkan Pembiayaan SRIA Wakaf ke SGM, Ini Targetnya - Emitennews.com",
+      "reasons": [
+        "📰 Bank Muamalat Salurkan Pembiayaan SRIA Wakaf ke SGM, Ini Targetnya - Emitennews.com",
+        "🏷️ Sumber: Emitennews.com",
+        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
+        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
+      ],
+      "updated": "25 Dec 2026 • 14:43 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -235,7 +235,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "25 Dec 2026 • 10:23 WIB • AUTO DRAFT",
+      "updated": "25 Dec 2026 • 14:43 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
