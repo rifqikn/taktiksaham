@@ -2,21 +2,21 @@
   "version": 1,
   "date": "2026-12-29",
   "display_date": "Selasa, 29 Desember 2026",
-  "generated_at": "2026-12-29T11:58:00.282298+07:00",
-  "generated_at_wib": "29 Dec 2026 • 11:58 WIB",
+  "generated_at": "2026-12-29T15:25:09.625786+07:00",
+  "generated_at_wib": "29 Dec 2026 • 15:25 WIB",
   "headline": "BBCA Masuk Daftar, Ini 3 Emiten yang Bagikan Dividen 4 Kali pada 2026 - KONTAN",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "IBST • CNBC • TOBA • POGI • CPNS • CDIA menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "CNBC • TOBA • TLKM • PTRO • POGI • CPNS menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
-    "IBST",
     "CNBC",
     "TOBA",
+    "TLKM",
+    "PTRO",
     "POGI",
     "CPNS",
-    "CDIA",
-    "CARE",
-    "BBCA"
+    "CNMA",
+    "CDIA"
   ],
   "price_feed": false,
   "news": [
@@ -34,19 +34,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1JfaXltekVOZWF1MUUzWnJ1SHF2Y3JrYVItT0FJWXpHcWVvd3cyYkNGR01ZYmRaMWF0dmJGSFlZSEljTi0ydWpLQWF4dXhVc2NMbXpBNUc0LUloTDRRZEFtc3NYemhJSmlrWGxObjBFY2NiazVIY1VMSlVlNGVJdkt1Sm5RVmdGZGZOblhVZ09jbm8wcGdCa041T28wa0hibkRlRkg4SFE?oc=5"
     },
     {
-      "title": "Emiten Grup Djarum IBST Segera Delisting dari BEI - Monitor Indonesia",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "IBST",
-      "summary": "Headline terbaru dari Monitor Indonesia: Emiten Grup Djarum IBST Segera Delisting dari BEI - Monitor Indonesia",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Monitor Indonesia",
-      "time": "29 Dec 2026 • 11:22 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU19LU0lieWt3R3JKeWVfaG1QSEFVUHl5ck43YVFZejBhQWZ1eGlvVF9DaVpxOEV1RV80bE9heFhaUkxZa3lrUFBsdnhTUTFXR1BaYjI0cHJpVE5SZm05TEFqTndFNWVFMkRVT1J5TlBWdzNmZ1Z2ZUkzVzl5ZkZnYjVTQmhRVXc4REFtLWxXV0JJMDhSZmVlN3BTWlkxUnBxNXhQQzhNRFlsbGxHbUhv?oc=5"
-    },
-    {
       "title": "35 Ribu Formasi CPNS 2026 Berpotensi Kosong Setelah Pendaftaran Ditutup - JournalArta",
       "bgClass": "bg-usjobs",
       "category": "macro",
@@ -58,32 +45,6 @@
       "time": "29 Dec 2026 • 10:11 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3VjZG9uX1RtcWEyR1NyUUZibUZaSUI4U3JiaVRRRzBxVDNzVmpJQTUwVFJERVM0elJiRjNYYm5peklCeUpEdUQ5QkhUWXlUX2Z1WlVoNzh2MmEydm42Y1Z5OUZpYTZNeUsybzFWUHg1ZmdVcWZTV2RMVWtvdV9VaFN3UWpPSktzRXNoNW1ocm5OZXFtN3dlMDQ2dVlIbmxEclRoenlZU0lOSTBzUVg0Uk13?oc=5"
-    },
-    {
-      "title": "Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap - Head Topics",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "IBST",
-      "summary": "Headline terbaru dari Head Topics: Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap - Head Topics",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Head Topics",
-      "time": "29 Dec 2026 • 09:40 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTJ4OHREQzI3R1pfSW14ZjdkMHRMZlQ0NFNIMDZSY28wS2xDQ0YxQ2pucE1GRzVwWS1zSDFXNzNIR1JvMnRUSDdnbmxMdkxtc1lPcGs5dGI3bXVTQkZhYWlHU2FRdnZXY2hITnI1ZFljNzN4M0NmRmdCa0lvRkR3eW9Ka3NYMEc2MmVtZnllOTY?oc=5"
-    },
-    {
-      "title": "Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap - CNBC Indonesia",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "IBST • CNBC",
-      "summary": "Headline terbaru dari CNBC Indonesia: Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap - CNBC Indonesia",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "CNBC Indonesia",
-      "time": "29 Dec 2026 • 09:35 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSjY4NE5zZk9HZTZxamM0XzBXQ3M2ek1tUEZTQlJxVS11RUQ4cjdNaHlCNnRMd1pVNURQVDRXLWtZTGFpcllTM3ZOcHdOQVdMM0liRFRqb1NQdjdXUE1YbW9DVldHR1VxM1cwcVR6OEFNbW5EVzFXbi1IVnpjTWlKd2tmVGVBTGJlWW9FQXhYOWMyWGg3OHNadWo1VWwzREUyVTl5TU9XeGlZS0UyQkVWWUg2Y092ZE12SmpwTUhyQ29lcFpaOUR3a2NGTdIB0AFBVV95cUxPa2RCLXp0QmwzYVBSeWtVSzhreC1TZlF6UHcya29uTTRJdzl1U2hlZUVDMXNlOERnd3NEZFpaNXhoczYtVXhTNzdmX1BYQU9uaG5DdkJxNFUzUWhjbVR4NmttN1dqVXRQeXNtbFo2TkxoYWw2eE80V0JBQmVsS1ZCbm5HNkEwYWNGS1hHREw0M0liM1FJUkh6c0V2R1N3TFpsZzlFTkRLek11OVFfT0ZyZ2ktTXNFUUMyOUdjVEhwRldJMEMxZG5uZFBpZWVabV96?oc=5"
     },
     {
       "title": "Reformasi Pasar Modal RI, OJK & BEI Siapkan 8 Langkah Besar - CNBC Indonesia",
@@ -109,7 +70,7 @@
       "source": "CNBC Indonesia",
       "time": "29 Dec 2026 • 08:54 WIB",
       "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdW45dXlwVUw5ZU9GLTZlaUkzTzYwOG9Vd0NYeGNUc0c1M1pLb2JmUlQyOXM1MkNsbDdRUXpzWG5kWDNxUFRGZHdtdDk5WDd2UzlZbGRLT04xLXhnMnBuY1hoWF9yeGVPRG9SYmZhLWpwTWN4NUJqWTRPcGpBOGk0bnJZR3ZqTS1WV1dBaHB6MkNJcExQejJfekEzMlpDSUZMNVRXUzA5aDJKd3RBUmtYZGFXT21nallJZjZaYlB3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdW45dXlwVUw5ZU9GLTZlaUkzTzYwOG9Vd0NYeGNUc0c1M1pLb2JmUlQyOXM1MkNsbDdRUXpzWG5kWDNxUFRGZHdtdDk5WDd2UzlZbGRLT04xLXhnMnBuY1hoWF9yeGVPRG9SYmZhLWpwTWN4NUJqWTRPcGpBOGk0bnJZR3ZqTS1WV1dBaHB6MkNJcExQejJfekEzMlpDSUZMNVRXUzA5aDJKd3RBUmtYZGFXT21nallJZjZaYlB30gHDAUFVX3lxTE01U0dXQUJFVl9yV2JuQmNGWFBXT0toTnpVMjduamlVeVZibjB1NWExS2ZLb1ZZYnpxV2NvcmN1OEZBMHNGZWVNY1M4RExfYmZaT1hjbVFtOWpaNGhKRXMzeTMwWlZjMjJBb0pvd25HWi1tQ3Ewc1dwT1N1M0RrWmJ2aTZRU3ltdkg5VmpZMzlmekRDQjlMS3NXbmstZFAtNVkxcC1XZi0zY2dDUklBaXJ0ZFNTUUZ0azVJRHZvYWdYbXlRcw?oc=5"
     },
     {
       "title": "IHSG Melemah 28 Desember 2026, TOBA dan CDIA Ekspansi - Demokratis.co.id",
@@ -136,34 +97,48 @@
       "time": "29 Dec 2026 • 07:58 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc0JlN3VnWjVNUXlnV3hRY1pXSzFSYjVFTjlmdjhtaVFxOHlySFUzV0FWWDVsUklTSUZ2QXk4T0NNaE43alBGdGIyd1JycWZxYkpuU3o1ckx0eWFtaDg4M3lOelVya2U0amtKeWY2MHlBZThnVW8tNkFpLWJXblZiXzk1TjVtT0NvUFVBNlZpYXZLLU1xa3N6NnFjbEpud29MUkM3ag?oc=5"
+    },
+    {
+      "title": "Saham PTRO Naik 7,2 Persen ke Rp2.680 saat IHSG Melemah - JournalArta",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "PTRO",
+      "summary": "Headline terbaru dari JournalArta: Saham PTRO Naik 7,2 Persen ke Rp2.680 saat IHSG Melemah - JournalArta",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "JournalArta",
+      "time": "29 Dec 2026 • 03:31 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44cmlJS2ludTVDZUR3WUVVbFBQMkZqclNjVEFoUTNKbWJwNWVEaGUwWU9SUlVRY2dqSy1FUndnYlNzLTlPdkxMd0ZyZmYwRVNwNWRObjBZR2doUTB6dUg2TEl5b093dFh3OEVpaHhKVDhyanFwdE8ydzU3SjA?oc=5"
+    },
+    {
+      "title": "Harga Jauh di Bawah IPO, CNMA Singgung Soal MSCI - Market - Bloomberg Technoz",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNMA",
+      "summary": "Headline terbaru dari Bloomberg Technoz: Harga Jauh di Bawah IPO, CNMA Singgung Soal MSCI - Market - Bloomberg Technoz",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Bloomberg Technoz",
+      "time": "28 Dec 2026 • 19:25 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2RjVklzR2ZTdnl1ZC04cVZmVWZSSUpzcVBUMVVmSnA0SzlkZ1FHcFhtUDFnYzAxS2oxUVNhNzB5YTAtcjctNFdhN3pmd2t3UlE2UmtHdloyQVZ1OS1xQi1IbW81VjNGeUo1eGp1cF9NUEpLVTBDZkNVMjBhMWt3RW00LXozNFVoU1UtUEtCUndMS1FDZ05XUVJDbjRzZEJ1TmRj?oc=5"
+    },
+    {
+      "title": "IHSG Hari Ini Turun 0,30% ke 5.173, TLKM dan BUMI Menekan - Gotrade",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "TLKM • BUMI",
+      "summary": "Headline terbaru dari Gotrade: IHSG Hari Ini Turun 0,30% ke 5.173, TLKM dan BUMI Menekan - Gotrade",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Gotrade",
+      "time": "28 Dec 2026 • 17:34 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2V0FPUXA3M2c1enUyQ2Y1YW5CaF80Zk0xd29nZ3lWclBycUp4MVVLU3B6WWRWYjY2LVhtaW8zUUJzRGZrd3k4LXVyUDI1TmZIak0taGp4N3E2SkZjX1ZIUjludkdBLVhyVDgydkVTUnU5OFB0cDNlZDhac0w3dw?oc=5"
     }
   ],
   "recommendations": [
-    {
-      "ticker": "IBST",
-      "company": "Auto Detected",
-      "status": "wait",
-      "statusLabel": "Auto News Catalyst",
-      "planStatus": "AUTO DRAFT — News Only",
-      "timeframe": "Watchlist",
-      "entry": "Tunggu konfirmasi teknikal",
-      "entryNum": null,
-      "tp": "—",
-      "tpNum": null,
-      "cl": "Sesuaikan setelah entry",
-      "clNum": null,
-      "riskLabel": "Review manual",
-      "whyNow": "Emiten Grup Djarum IBST Segera Delisting dari BEI - Monitor Indonesia",
-      "reasons": [
-        "📰 Emiten Grup Djarum IBST Segera Delisting dari BEI - Monitor Indonesia",
-        "🏷️ Sumber: Monitor Indonesia",
-        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
-        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
-      ],
-      "updated": "29 Dec 2026 • 11:58 WIB • AUTO DRAFT",
-      "autoDraft": true,
-      "priceFeed": false
-    },
     {
       "ticker": "CNBC",
       "company": "Auto Detected",
@@ -178,14 +153,14 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap - CNBC Indonesia",
+      "whyNow": "Reformasi Pasar Modal RI, OJK & BEI Siapkan 8 Langkah Besar - CNBC Indonesia",
       "reasons": [
-        "📰 Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap - CNBC Indonesia",
+        "📰 Reformasi Pasar Modal RI, OJK & BEI Siapkan 8 Langkah Besar - CNBC Indonesia",
         "🏷️ Sumber: CNBC Indonesia",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "29 Dec 2026 • 11:58 WIB • AUTO DRAFT",
+      "updated": "29 Dec 2026 • 15:25 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -210,12 +185,12 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "29 Dec 2026 • 11:58 WIB • AUTO DRAFT",
+      "updated": "29 Dec 2026 • 15:25 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
     {
-      "ticker": "POGI",
+      "ticker": "TLKM",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -228,14 +203,39 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Hari Ibu 2026, POGI dan Pegadaian Gelar SPRIN CARE di 12 Cabang - JournalArta",
+      "whyNow": "IHSG Hari Ini Turun 0,30% ke 5.173, TLKM dan BUMI Menekan - Gotrade",
       "reasons": [
-        "📰 Hari Ibu 2026, POGI dan Pegadaian Gelar SPRIN CARE di 12 Cabang - JournalArta",
+        "📰 IHSG Hari Ini Turun 0,30% ke 5.173, TLKM dan BUMI Menekan - Gotrade",
+        "🏷️ Sumber: Gotrade",
+        "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
+        "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
+      ],
+      "updated": "29 Dec 2026 • 15:25 WIB • AUTO DRAFT",
+      "autoDraft": true,
+      "priceFeed": false
+    },
+    {
+      "ticker": "PTRO",
+      "company": "Auto Detected",
+      "status": "wait",
+      "statusLabel": "Auto News Catalyst",
+      "planStatus": "AUTO DRAFT — News Only",
+      "timeframe": "Watchlist",
+      "entry": "Tunggu konfirmasi teknikal",
+      "entryNum": null,
+      "tp": "—",
+      "tpNum": null,
+      "cl": "Sesuaikan setelah entry",
+      "clNum": null,
+      "riskLabel": "Review manual",
+      "whyNow": "Saham PTRO Naik 7,2 Persen ke Rp2.680 saat IHSG Melemah - JournalArta",
+      "reasons": [
+        "📰 Saham PTRO Naik 7,2 Persen ke Rp2.680 saat IHSG Melemah - JournalArta",
         "🏷️ Sumber: JournalArta",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "29 Dec 2026 • 11:58 WIB • AUTO DRAFT",
+      "updated": "29 Dec 2026 • 15:25 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
