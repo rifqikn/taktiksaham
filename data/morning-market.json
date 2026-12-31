@@ -2,24 +2,88 @@
   "version": 1,
   "date": "2026-12-31",
   "display_date": "Kamis, 31 Desember 2026",
-  "generated_at": "2026-12-31T10:53:47.069351+07:00",
-  "generated_at_wib": "31 Dec 2026 • 10:53 WIB",
-  "headline": "Sanksi Free Float 83 Emiten Ditunda hingga Desember 2027, SUPR hingga IGAR Pilih Keluar Bursa - Ajaib",
+  "generated_at": "2026-12-31T14:59:43.159206+07:00",
+  "generated_at_wib": "31 Dec 2026 • 14:59 WIB",
+  "headline": "Ingin Buka Suspensi Saham, Direktur MTPS Beber Progres Ini - Emitennews.com",
   "summary": "9 berita terseleksi otomatis dari headline terbaru pasar Indonesia.",
   "focus_label": "Selective / News Driven",
-  "focus_text": "FILM • TPIA • SUPR • NATO • MBMA • IGAR menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
+  "focus_text": "CNBC • TPIA • SUPR • MTPS • IGAR • GOTO menjadi ticker yang paling sering terdeteksi pada headline terbaru.",
   "top_tickers": [
-    "FILM",
+    "CNBC",
     "TPIA",
     "SUPR",
-    "NATO",
-    "MBMA",
+    "MTPS",
     "IGAR",
-    "DPNS",
-    "CNBC"
+    "GOTO",
+    "FTSE"
   ],
   "price_feed": false,
   "news": [
+    {
+      "title": "Ingin Buka Suspensi Saham, Direktur MTPS Beber Progres Ini - Emitennews.com",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "MTPS",
+      "summary": "Headline terbaru dari Emitennews.com: Ingin Buka Suspensi Saham, Direktur MTPS Beber Progres Ini - Emitennews.com",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Emitennews.com",
+      "time": "31 Dec 2026 • 14:30 WIB",
+      "featured": true,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMmJMRWRyOXcxbmRSV1RENkhMdXJLNXZwcTlHUXYwNXRIWWNjRWhYUVI1cGVtY2hkNlNUQkhXUEZoM3UzamNIZ0VCU0x2LVJNRG9TUHYxSTltaTAxSGN4UTRJTkFqLUc4U0ZaRDlLODY3aG5CTVJYRTAyVXlxaHExQ3lvMGl6RUx2cDZSS2FMRmQzVms?oc=5"
+    },
+    {
+      "title": "GOTO Musnahkan 32,18 Miliar Saham Treasuri Setara 2,7% Porsi Modal - Emitennews.com",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "GOTO",
+      "summary": "Headline terbaru dari Emitennews.com: GOTO Musnahkan 32,18 Miliar Saham Treasuri Setara 2,7% Porsi Modal - Emitennews.com",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Emitennews.com",
+      "time": "31 Dec 2026 • 14:15 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSTRJeWR5dHlYNDVEMHdFOERMaFhhQUFWanQwVHYtOEFmbWFsLVBidkM1UlNSeTVMT2VhUUhrLXJjQVBPMGdXRHp4WTM3cVFkRTNPQ25LTXZJUm9XWTFISi1VNkZaUXFneTlRWEQ5ZlE4bThTc1oxX01TMHJ2Q1FrY1UyTGI4ek1aZWhrVnZRb2pEUVpzY1JpQTdrNA?oc=5"
+    },
+    {
+      "title": "Masih Ada 4 Calon Emiten Antre IPO per Akhir 2026, 2 Beraset Jumbo - CNBC Indonesia",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: Masih Ada 4 Calon Emiten Antre IPO per Akhir 2026, 2 Beraset Jumbo - CNBC Indonesia",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "CNBC Indonesia",
+      "time": "31 Dec 2026 • 13:49 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaFg3cVdxUTB4UlJWYkRRaGdFOUt6S25DTEludl92RVlFUGNaWFJBSElWY2JYYmUxZ015bXRhM0UzMEhNbk1xWUw1TW5Fd1lRUnRGamVFUlY2V2Z0aVVubl9CWHlRYzRiaU9yNEhsWElYWER4SnF6LU5ybkhuSEhMWEg5MTlBbURIS3paVXkxN0hYeXE3c0tyUEd3YkNteW5GR0NRQmFjUnpneXNBckdOUkl5NnA5c3BfYmozV05Kd3pQc3dhaVHSAcsBQVVfeXFMTzB5OGlrOUhoa3c0R0s1MlZmYzFkTnU4R0ZqMUJRd1pjcHJSWjVQcjhwVy1IVjlHXy1fdTdwT2RTX3YwNHJjSl9qS09SSE55WkVYbFZaemJCOFdiLV9GUkIyellhUmhFckFnQTFkajhrNkRseW9faGpqLTJvWGFYX1RuQjZCTTZXVllfV0pKNGk5NDZ5SGNZaXBHU3dySjU0akQwWV8yczcwTm1DdklsbUZfVHpxSHVNcGdLbHNfVmJNR1B6SG5zUGNORTQ?oc=5"
+    },
+    {
+      "title": "Kinerja Bursa Saham RI di 2026: Gelap! - CNBC Indonesia",
+      "bgClass": "bg-china",
+      "category": "earnings",
+      "categoryLabel": "Kinerja Emiten",
+      "tickers": "CNBC",
+      "summary": "Headline terbaru dari CNBC Indonesia: Kinerja Bursa Saham RI di 2026: Gelap! - CNBC Indonesia",
+      "impact": "🟡 Perhatikan perubahan laba, margin, dan respons harga setelah laporan kinerja.",
+      "source": "CNBC Indonesia",
+      "time": "31 Dec 2026 • 13:45 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVdjbUxWaUdyd283Y3lQS3ZpOTZfRW5tMGtqWFJNZUN3Tm9vRWJiRl82LUdPdW1CUjN6RUo5a0ZFTFRRT0tpeXRqc2EzWlBuWm04Mm5JX2dUWE5DNFZDLTJCOXdNR2hNQWczMXR1b0JxWkxkSjRwVDRLSkJERXNiemRMNU5KQ2hUMHE0LU1kSjNFYTJ4d21PQmxrRGdPeWV5V0ZV?oc=5"
+    },
+    {
+      "title": "OJK Klaim 20 Kali Lobi MSCI–FTSE, Agar Indonesia Tetap Secondary EM - Emitennews.com",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "FTSE",
+      "summary": "Headline terbaru dari Emitennews.com: OJK Klaim 20 Kali Lobi MSCI–FTSE, Agar Indonesia Tetap Secondary EM - Emitennews.com",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "Emitennews.com",
+      "time": "31 Dec 2026 • 11:29 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRjdMeTlkT3RJeXUyZjlTMjJYcDhzbHNkRzI1QU5iU1lwazF6eFp6cV9kQVNteWhqSzlhbUxubmJZUnlPM3hya2s0V0FDbENrSkNfMlp2eDdjWVhxNjBfdkhmcTRsQjUyMWlrS0k5TVJ6bU5Td09SS3ZQNWZMbzIwMnFXY0UyTkhscHdjQ0c2UFlhdzc1Sk9VOVdEQnlIZw?oc=5"
+    },
     {
       "title": "Sanksi Free Float 83 Emiten Ditunda hingga Desember 2027, SUPR hingga IGAR Pilih Keluar Bursa - Ajaib",
       "bgClass": "bg-usjobs",
@@ -30,7 +94,7 @@
       "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
       "source": "Ajaib",
       "time": "31 Dec 2026 • 10:11 WIB",
-      "featured": true,
+      "featured": false,
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSG9vMXQ4bzNCRjkwaEdjZExLQlBSVlplSUxueHFxVEtIZ0dVQll2VHBNNHRxNDBLc3o3QUI3d0VnSzNaczBJMlMtVUNpeXZXTjIyVmhUdmNFMXM1QVJLaHl0YWkxR1pRcTQ1bTNfeXBlbWQ1aktFTmgwZWtyb0hXejZKTUZKSGRVb18wcnlyLUR4ZmdIUi12ckJHOFZ6MDVmMkxIYndB?oc=5"
     },
     {
@@ -47,6 +111,19 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tbjRIdldMUUFxTmZfYUhaWmRrdTF1N3VPOTB5TWRpMjVqaEtZVEtJRlZIMGhJSGZiTWdHQlZSRTFUdnRPNE5QVkJyNy1GcndwU1JIS2tyeWs2Y0o5Tmp5Rlp3MEV3a1BndGZR?oc=5"
     },
     {
+      "title": "Kepemilikan TPIA Capai 20,03%, Cek Kembali 6 Saham Milik Prajogo Pangestu Terbaru - KONTAN",
+      "bgClass": "bg-usjobs",
+      "category": "macro",
+      "categoryLabel": "Makro & Market",
+      "tickers": "TPIA",
+      "summary": "Headline terbaru dari KONTAN: Kepemilikan TPIA Capai 20,03%, Cek Kembali 6 Saham Milik Prajogo Pangestu Terbaru - KONTAN",
+      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
+      "source": "KONTAN",
+      "time": "31 Dec 2026 • 09:49 WIB",
+      "featured": false,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGhNNnF3S3NyamRqU3ZWREFyUUpfMlZEa0J6M25yMjRfLTMtM3Q5MGtWc1p3OXdmVkRlX09IeERHZTJpY1AwMXBTUlotV1ZvMFFKSG1JWUFwMXJEcDdzTVZCMUtnMUlqVnc3ZmJBbDFNV3NnbVJVM2xXQzhueWdrc01adlJlSzdVc0MyWlJMOFhvUUZnNnI3ak1uYXNqUy1VUEc5WXZTZnRPS2hmVXk5Y3lLaE5Udw?oc=5"
+    },
+    {
       "title": "Video: BEI Resmi Tutup Perdagangan Bursa Saham RI 2026 - CNBC Indonesia",
       "bgClass": "bg-usjobs",
       "category": "macro",
@@ -58,89 +135,11 @@
       "time": "31 Dec 2026 • 09:25 WIB",
       "featured": false,
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3lIamp3UTdEZ3MzeDVxWFJ1d25jbWIta2t0QlZUNjRWbzV5WjRDZHhXTjNaa3h4Z3RsUk40V2I5YlFsRzRMMng4NjduY1ZWRmF3N2hOUUxXWVVmaFdFMGRkVldkay1lVUdnMWlmZWYzVEFNVFppa3RHYTF6R21EXzhnek1jdnlTN0h2RHJVZW5GWmg5RnJFU21YUW9IYkFBcFVYeWhaZUdxUVdpT04tRWx2SWVHQQ?oc=5"
-    },
-    {
-      "title": "Asing Lepas Rp131,46 Triliun Sepanjang 2026, Pemegang Saham Bumi Resources Bertambah 331.377 - JournalArta",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "BUMI",
-      "summary": "Headline terbaru dari JournalArta: Asing Lepas Rp131,46 Triliun Sepanjang 2026, Pemegang Saham Bumi Resources Bertambah 331.377 - JournalArta",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "JournalArta",
-      "time": "31 Dec 2026 • 09:13 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONWVCbHV5UkNKVVB2UHk3UVRJSWV0NW94OU9CVmFoNDRNaWV1azhzQlFqd0hkcnI0VHoxaGxJbDl5TzF4b3I1bjk3eU5tMmZjNEhkaElJTzktYTBVZlphSEVKeTUxV2FLSElMbXR4b3gySGEwM3JZejBEUWZod2Q4TFFIcHZ3RC1sSlBWWGxYNW1TTXFzMlZUaU1JZWxJSDdVYmdJQU16VGdvdnk1QXJPR0JyZTROZzJUaF9pbDF3bXprbVIyTVFqdmI1OA?oc=5"
-    },
-    {
-      "title": "Pefindo Tegaskan Peringkat idA MBMA Saat Sahamnya Turun 2,79% ke Rp348 - JournalArta",
-      "bgClass": "bg-hormuz",
-      "category": "sector",
-      "categoryLabel": "Sektor & Komoditas",
-      "tickers": "MBMA",
-      "summary": "Headline terbaru dari JournalArta: Pefindo Tegaskan Peringkat idA MBMA Saat Sahamnya Turun 2,79% ke Rp348 - JournalArta",
-      "impact": "🟡 Sentimen sektor/komoditas perlu dikonfirmasi pada emiten terkait.",
-      "source": "JournalArta",
-      "time": "31 Dec 2026 • 06:20 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWNILTROZFZ2eEs3c282d1o4b2RPRnRnUkdSVFJ2SHFFd1pRUnFiU0FpYThrZUV2cUkxaXUxUUQtOEZqVm1tc2dvNHNuZkhJX010RHZrbFV6NzJHS0FaUzhjTzgxZDl2bVQ3YTE5Y1VHSVdxeEl4YmNoVjdrcS0yOHd3Q3hackVqQ2t5MG5KWVBlb1VtRWNFc3QwcWtqWlhfVmRJdmhLdmJha0FqS2c?oc=5"
-    },
-    {
-      "title": "Perdagangan Saham DPNS dan NATO Terhenti, Ini Latar Belakangnya - RuangOjoL.com",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "DPNS • NATO",
-      "summary": "Headline terbaru dari RuangOjoL.com: Perdagangan Saham DPNS dan NATO Terhenti, Ini Latar Belakangnya - RuangOjoL.com",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "RuangOjoL.com",
-      "time": "31 Dec 2026 • 02:31 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40cDZIc19LWENpbHk0NW1ab09DZWIxclBvemNDeGRxbzVWOGRTUTRTeHpleVd3RHRJSVV3Tm9qdW1JRTBOY292UDBSSmRHQm9adlVOVDVoWS0xWXNmWkJqZXV0SUJERGsxWTdZTkpJWkZYMGozOXNIZWpn?oc=5"
-    },
-    {
-      "title": "Saham FILM Anjlok 98 Persen Sepanjang 2026 - MediaKompeten",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "FILM",
-      "summary": "Headline terbaru dari MediaKompeten: Saham FILM Anjlok 98 Persen Sepanjang 2026 - MediaKompeten",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "MediaKompeten",
-      "time": "30 Dec 2026 • 20:24 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsdHZXcHNTN0VCQV9FeDNkSmo3TVgtdVp5Q1dYRThTMmZEaXZldEhlRngyMHozcWs5MXp0Y2w4WUE5SkI2MGdLTTNtY3AtLVFZWkN6Q2ZIRVZWYzk2MEkyZzdDWVo?oc=5"
-    },
-    {
-      "title": "Saham FILM Pimpin Daftar Saham Terburuk Sepanjang 2026 - Demokratis.co.id",
-      "bgClass": "bg-usjobs",
-      "category": "macro",
-      "categoryLabel": "Makro & Market",
-      "tickers": "FILM",
-      "summary": "Headline terbaru dari Demokratis.co.id: Saham FILM Pimpin Daftar Saham Terburuk Sepanjang 2026 - Demokratis.co.id",
-      "impact": "🟡 Headline market-wide. Konfirmasi dampaknya terhadap IHSG dan sektor terkait.",
-      "source": "Demokratis.co.id",
-      "time": "30 Dec 2026 • 20:23 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fa1VyU1BrLWZyNDRRQlZKUlBFOGV4S29kbmlQS25WYlUwV2hYYVQxR1RiYXZ6QUNwWTNRZ3hwOVpqWDBRbURsS0xoWjhuYnk5X1ZOcDU5Zlk3NHZpTFRzOFkzWjVQOVNaSWxJ?oc=5"
-    },
-    {
-      "title": "Menilik Prospek Kinerja Emiten BUMN pada Tahun 2027 - kontan.co.id",
-      "bgClass": "bg-china",
-      "category": "earnings",
-      "categoryLabel": "Kinerja Emiten",
-      "tickers": "BUMN",
-      "summary": "Headline terbaru dari kontan.co.id: Menilik Prospek Kinerja Emiten BUMN pada Tahun 2027 - kontan.co.id",
-      "impact": "🟡 Perhatikan perubahan laba, margin, dan respons harga setelah laporan kinerja.",
-      "source": "kontan.co.id",
-      "time": "30 Dec 2026 • 19:01 WIB",
-      "featured": false,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXpIN3ZDa2hmekdXdDA4amtNWkhkYzRILVR4RFc0WjFoLVRMSG9UdHNUQi1OSWtReDVSNEMzeW45NlJ2MWtrSUlLOUFuSnVnYVZnWmFfTFdLMDhnR3NISlF2RkZqUEJMemxGYkh1eVE5bUFwM1F5aGtUNVk3M3ZCVG9kSktyLV8wNTdOVTRpa27SAYgBQVVfeXFMTk51a1hOZTc3Zkh2NTlySmNtbjJZdWwyZUtWSlBneFFkaFNVV09VOVBCaExwclhKbUVHaTAwQVU4bTlKeGtUZWFhdFFGcExCX1dLNVFVamh6bUc0WWc1V0U0NEQwM0ttMFVUU0lWS1N4TjV1anRwUUFmUU9uWXE4cHdTeFZ3cm1ibQ?oc=5"
     }
   ],
   "recommendations": [
     {
-      "ticker": "FILM",
+      "ticker": "CNBC",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -153,14 +152,14 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Saham FILM Anjlok 98 Persen Sepanjang 2026 - MediaKompeten",
+      "whyNow": "Masih Ada 4 Calon Emiten Antre IPO per Akhir 2026, 2 Beraset Jumbo - CNBC Indonesia",
       "reasons": [
-        "📰 Saham FILM Anjlok 98 Persen Sepanjang 2026 - MediaKompeten",
-        "🏷️ Sumber: MediaKompeten",
+        "📰 Masih Ada 4 Calon Emiten Antre IPO per Akhir 2026, 2 Beraset Jumbo - CNBC Indonesia",
+        "🏷️ Sumber: CNBC Indonesia",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "31 Dec 2026 • 10:53 WIB • AUTO DRAFT",
+      "updated": "31 Dec 2026 • 14:59 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -185,7 +184,7 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "31 Dec 2026 • 10:53 WIB • AUTO DRAFT",
+      "updated": "31 Dec 2026 • 14:59 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
@@ -210,12 +209,12 @@
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "31 Dec 2026 • 10:53 WIB • AUTO DRAFT",
+      "updated": "31 Dec 2026 • 14:59 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     },
     {
-      "ticker": "NATO",
+      "ticker": "MTPS",
       "company": "Auto Detected",
       "status": "wait",
       "statusLabel": "Auto News Catalyst",
@@ -228,14 +227,14 @@
       "cl": "Sesuaikan setelah entry",
       "clNum": null,
       "riskLabel": "Review manual",
-      "whyNow": "Perdagangan Saham DPNS dan NATO Terhenti, Ini Latar Belakangnya - RuangOjoL.com",
+      "whyNow": "Ingin Buka Suspensi Saham, Direktur MTPS Beber Progres Ini - Emitennews.com",
       "reasons": [
-        "📰 Perdagangan Saham DPNS dan NATO Terhenti, Ini Latar Belakangnya - RuangOjoL.com",
-        "🏷️ Sumber: RuangOjoL.com",
+        "📰 Ingin Buka Suspensi Saham, Direktur MTPS Beber Progres Ini - Emitennews.com",
+        "🏷️ Sumber: Emitennews.com",
         "📊 Auto Draft belum membuat level BUY tanpa konfirmasi teknikal.",
         "⚠️ Periksa chart, likuiditas, dan risiko sebelum transaksi."
       ],
-      "updated": "31 Dec 2026 • 10:53 WIB • AUTO DRAFT",
+      "updated": "31 Dec 2026 • 14:59 WIB • AUTO DRAFT",
       "autoDraft": true,
       "priceFeed": false
     }
